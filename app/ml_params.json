@@ -1,0 +1,18 @@
+{
+ "om01": {
+  "criterion": "absolute_error",
+  "max_features": 0.5,
+  "min_samples_leaf": 5,
+  "n_estimators": 200
+ },
+ "om02": {
+  "max_features": 0.5,
+  "min_samples_leaf": 10,
+  "n_estimators": 300
+ },
+ "knn_om03": {
+  "n_neighbors": 15,
+  "weights": "distance"
+ },
+ "origen": "Hiperparámetros elegidos por validación cruzada temporal en la Fase 4 (datos sintéticos)."
+}

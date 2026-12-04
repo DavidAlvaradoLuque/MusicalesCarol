@@ -1,0 +1,8 @@
+.secret_key
+taller.db*
+modelos/*.joblib
+modelos/meta.json
+__pycache__/
+.venv/
+venv/
+*.pyc

@@ -1,0 +1,15 @@
+base             RF   val AUC 0.595 acc 0.711 umbral 0.78 | TEST AUC 0.689 exact 0.686 detecta 0.01
+base             HGB  val AUC 0.595 acc 0.712 umbral 0.75 | TEST AUC 0.694 exact 0.686 detecta 0.00
+base             LR   val AUC 0.600 acc 0.713 umbral 0.71 | TEST AUC 0.677 exact 0.686 detecta 0.00
++holg_h          RF   val AUC 0.634 acc 0.714 umbral 0.75 | TEST AUC 0.714 exact 0.701 detecta 0.08
++holg_h          HGB  val AUC 0.618 acc 0.712 umbral 0.77 | TEST AUC 0.721 exact 0.688 detecta 0.01
++holg_h          LR   val AUC 0.600 acc 0.714 umbral 0.79 | TEST AUC 0.683 exact 0.688 detecta 0.01
++p_emp           RF   val AUC 0.631 acc 0.712 umbral 0.79 | TEST AUC 0.712 exact 0.695 detecta 0.04
++p_emp           HGB  val AUC 0.608 acc 0.712 umbral 0.77 | TEST AUC 0.710 exact 0.692 detecta 0.02
++p_emp           LR   val AUC 0.634 acc 0.722 umbral 0.62 | TEST AUC 0.707 exact 0.708 detecta 0.12
++todas           RF   val AUC 0.630 acc 0.712 umbral 0.75 | TEST AUC 0.710 exact 0.712 detecta 0.11
++todas           HGB  val AUC 0.609 acc 0.712 umbral 0.74 | TEST AUC 0.713 exact 0.697 detecta 0.05
++todas           LR   val AUC 0.618 acc 0.718 umbral 0.63 | TEST AUC 0.717 exact 0.705 detecta 0.10
++todas+cargatipo RF   val AUC 0.630 acc 0.712 umbral 0.76 | TEST AUC 0.711 exact 0.705 detecta 0.08
++todas+cargatipo HGB  val AUC 0.603 acc 0.712 umbral 0.75 | TEST AUC 0.719 exact 0.697 detecta 0.04
++todas+cargatipo LR   val AUC 0.614 acc 0.718 umbral 0.65 | TEST AUC 0.719 exact 0.703 detecta 0.08

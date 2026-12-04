@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% from "_asis.html" import hero %}{% from "_atajos.html" import atajos %}{% block t %}Mis órdenes{% endblock %}{% block c %}<h2>Hola, {{ usuario().nombre.split(" ")[0] }}</h2><p class="sub">Tiene <b>{{ ordenes|length }}</b> orden(es) abiertas asignadas. Toque el código para ver el detalle y avanzar el trabajo.</p>
+{{ hero(asis) }}
+{{ atajos(usuario().rol) }}
+<div class="titulo-sec">Mis órdenes abiertas</div>
+<div class="card">{% if ordenes %}<table><tr><th>Orden</th><th>Cliente</th><th>Instrumento</th><th>Intervención</th><th>Estado</th><th>Entrega prometida</th></tr>
+{% for o in ordenes %}<tr><td><a href="{{ url_for('ordenes.detalle',id=o.id) }}">{{ o.codigo }}</a></td><td>{{ o.cliente.nombre }}</td><td>{{ o.instrumento.tipo if o.instrumento }}</td><td>{{ o.intervencion }}</td><td><span class="tag {{ o.estado }}">{{ o.estado }}</span></td>
+<td>{{ fecha(o.fecha_prometida) }}{% if o.fecha_prometida and o.fecha_prometida < hoy() %} <span class="tag venc">vencida</span>{% endif %}</td></tr>{% endfor %}</table>{% else %}<div class="vacio"><span class="ic" aria-hidden="true"></span>No tiene órdenes abiertas por ahora. ¡Buen trabajo!</div>{% endif %}</div>{% endblock %}

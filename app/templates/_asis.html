@@ -1,0 +1,4 @@
+{% from "_ico.html" import ico %}{% macro hero(asis) %}<section class="asis-hero" aria-label="Sugerencias del asistente virtual"><span class="asis-av">{{ ico('bot',28) }}</span><div class="grow">
+<h3>Su asistente virtual sugiere hoy</h3><p>{% if asis.sugerencias %}Esto es lo que conviene mirar primero.{% else %}Todo en orden: no hay nada urgente por ahora.{% endif %}</p>
+{% if asis.sugerencias %}<ul>{% for i in asis.sugerencias[:4] %}<li><span>{{ i.titulo }}</span><a href="{{ i.url }}">{{ i.enlace }} →</a></li>{% endfor %}</ul>{% endif %}
+<button type="button" class="btn" data-abrir-asistente>Abrir el asistente</button> <span class="small" style="opacity:.85;margin-left:8px">Modelo: {{ asis.motor }} · sugiere, usted decide</span></div></section>{% endmacro %}

@@ -1,0 +1,22 @@
+# Despliegue en Render (https://render.com): "New > Blueprint" y elegir el repositorio.
+services:
+  - type: web
+    name: taller-musicales-carol
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements-prod.txt
+    startCommand: bash render_start.sh
+    healthCheckPath: /salud
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: TALLER_SECRET          # clave de las sesiones: Render la genera sola
+        generateValue: true
+      - key: TALLER_CLAVE_DEMO      # clave de los 3 usuarios de demostración: la escribe usted al crear el servicio
+        sync: false
+      - key: TALLER_HTTPS           # cookies seguras (el sitio se sirve por HTTPS)
+        value: "1"
+      - key: TALLER_PROXY           # detrás del balanceador de Render
+        value: "1"
+      - key: WEB_CONCURRENCY        # 1 proceso: el plan gratuito tiene 512 MB de memoria
+        value: "1"

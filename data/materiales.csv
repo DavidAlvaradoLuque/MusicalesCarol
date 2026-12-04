@@ -1,0 +1,19 @@
+id_material,nombre,categoria,unidad_medida,precio,stock_actual
+M01,Grenadilla (bloque),Madera,bloque,180000,6.0
+M02,Ébano (bloque),Madera,bloque,220000,16.0
+M03,Arce (bloque),Madera,bloque,90000,15.0
+M04,Palorosa (bloque),Madera,bloque,160000,0.0
+M05,Corcho lámina 1 mm,Corcho,lámina,12000,8.0
+M06,Corcho lámina 2 mm,Corcho,lámina,15000,30.0
+M07,Corcho lámina 3 mm,Corcho,lámina,18000,-3.0
+M08,Resorte acero fino,Resorte,unidad,1200,32.0
+M09,Resorte acero medio,Resorte,unidad,1500,35.0
+M10,Resorte acero grueso,Resorte,unidad,1800,-1.0
+M11,Llave repuesto clarinete,Llave,unidad,85000,26.0
+M12,Llave repuesto flauta,Llave,unidad,95000,25.0
+M13,Llave repuesto saxofón,Llave,unidad,110000,4.0
+M14,Llave repuesto oboe,Llave,unidad,140000,0.0
+M15,Llave repuesto fagot,Llave,unidad,190000,29.0
+M16,Barniz oscuro,Barniz,litro,60000,19.0
+M17,Barniz incoloro,Barniz,litro,55000,30.0
+M18,Goma laca,Barniz,litro,70000,40.0

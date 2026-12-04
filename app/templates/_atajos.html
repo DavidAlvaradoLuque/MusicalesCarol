@@ -1,0 +1,8 @@
+{% from "_ico.html" import ico %}{% macro atajos(rol) %}<div class="titulo-sec">¿Qué desea hacer?</div><div class="atajos">
+<a class="atajo p" href="{{ url_for('ordenes.nueva') }}"><span class="ai">{{ ico('fileplus',24) }}</span>Recibir un instrumento<small>Crear una orden nueva</small></a>
+<a class="atajo" href="{{ url_for('core.clientes') }}"><span class="ai">{{ ico('users',24) }}</span>Buscar un cliente<small>Ver o registrar clientes</small></a>
+<a class="atajo" href="{{ url_for('ordenes.tablero') }}"><span class="ai">{{ ico('board',24) }}</span>Ver el avance<small>Cada orden según su etapa</small></a>
+<a class="atajo" href="{{ url_for('ordenes.tareas') }}"><span class="ai">{{ ico('check',24) }}</span>Mis tareas<small>Controles y pruebas por hacer</small></a>
+<a class="atajo" href="{{ url_for('inventario.lista') }}"><span class="ai">{{ ico('box',24) }}</span>Materiales<small>Existencias y consumos</small></a>
+{% if rol != 'Luthier' %}<a class="atajo" href="{{ url_for('reportes.mensual') }}"><span class="ai">{{ ico('chart',24) }}</span>Reportes<small>Resumen por período</small></a>{% endif %}
+</div>{% endmacro %}

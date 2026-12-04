@@ -1,0 +1,1238 @@
+id_instrumento,id_cliente,tipo_instrumento,marca,modelo,numero_serie,material_cuerpo,fecha_adquisicion
+I00001,C0001,Saxofón,Yamaha,YA-357,No disponible,Sintético,
+I00002,C0002,Saxofón,Selmer,SE-826,S559248,Sintético,2020-11-14
+I00003,C0002,Saxofón,Keilwerth,KE-321,S775240,,
+I00004,C0003,Saxofón,Keilwerth,KE-164,No disponible,Sintético,2010-12-15
+I00005,C0004,Oboe,Loree,LO-804,S730860,Ébano,2016-11-24
+I00006,C0005,Saxofón,Keilwerth,KE-401,S373980,Sintético,2018-01-18
+I00007,C0005,Otro,Fox,FO-322,S401323,Grenadilla,2002-02-08
+I00008,C0006,Saxofón,Selmer,SE-983,S611563,Sintético,2002-05-13
+I00009,C0007,Clarinete,Jupiter,JU-501,S132118,Grenadilla,1990-11-18
+I00010,C0007,Saxofón,Keilwerth,KE-325,S947118,Arce,1999-07-12
+I00011,C0008,Saxofón,Selmer,SE-690,S765551,Sintético,2003-05-20
+I00012,C0008,Flauta traversa,Pearl,PE-277,No disponible,Grenadilla,
+I00013,C0009,Saxofón,Jupiter,JU-817,S819413,Sintético,1995-10-02
+I00014,C0010,Clarinete,Leblanc,LE-196,S497838,Grenadilla,1998-05-26
+I00015,C0010,Oboe,Fox,FO-488,S164814,Grenadilla,1996-02-28
+I00016,C0011,Flauta traversa,Jupiter,JU-439,No disponible,Grenadilla,2000-01-27
+I00017,C0012,Clarinete,Buffet Crampon,BU-718,S846000,Grenadilla,1995-01-11
+I00018,C0013,Clarinete,Yamaha,YA-378,S800946,Ébano,2006-04-08
+I00019,C0013,Saxofón,Keilwerth,KE-946,S136359,Arce,1999-05-24
+I00020,C0014,Flauta traversa,Jupiter,JU-670,S169299,Sintético,2009-05-08
+I00021,C0015,Oboe,Fox,FO-590,S821865,,2010-05-23
+I00022,C0016,Saxofón,Selmer,SE-630,S372397,Arce,
+I00023,C0016,Oboe,Yamaha,YA-594,S157618,Grenadilla,1993-01-05
+I00024,C0017,Clarinete,Jupiter,JU-890,S481942,Sintético,1990-03-30
+I00025,C0017,Clarinete,Buffet Crampon,BU-298,S632230,Grenadilla,2008-06-23
+I00026,C0017,Saxofón,Conn,,S508925,Sintético,
+I00027,C0018,Saxofón,Selmer,SE-709,S186958,Arce,2010-08-10
+I00028,C0019,Clarinete,Selmer,SE-987,S376593,Grenadilla,2019-10-05
+I00029,C0020,Otro,Armstrong,AR-610,S562471,Sintético,2011-04-25
+I00030,C0021,Otro,Armstrong,AR-339,No disponible,Grenadilla,2012-11-28
+I00031,C0022,Saxofón,Conn,CO-574,S248931,Arce,2014-03-18
+I00032,C0022,Saxofón,Conn,CO-882,S180879,Arce,2020-06-22
+I00033,C0022,Oboe,Yamaha,YA-788,S638464,Grenadilla,
+I00034,C0023,Clarinete,Leblanc,LE-915,S211336,Grenadilla,1990-10-07
+I00035,C0023,Saxofón,Selmer,SE-714,S302071,Sintético,2016-01-29
+I00036,C0024,Clarinete,Jupiter,JU-427,S957475,Grenadilla,2008-09-25
+I00037,C0025,Clarinete,Selmer,SE-957,S777784,Ébano,
+I00038,C0026,Otro,Fox,FO-948,S962732,Grenadilla,2016-08-19
+I00039,C0027,Clarinete,Jupiter,JU-892,S445261,Grenadilla,2020-07-08
+I00040,C0028,Flauta traversa,Pearl,PE-589,S763634,Ébano,2019-01-12
+I00041,C0029,Flauta traversa,Jupiter,JU-430,S461855,Grenadilla,2015-06-26
+I00042,C0030,Flauta traversa,Yamaha,YA-135,S481763,Ébano,2023-05-20
+I00043,C0030,Oboe,Loree,LO-300,S138480,Grenadilla,1992-07-17
+I00044,C0031,Flauta traversa,Yamaha,YA-622,S423143,Sintético,1998-09-29
+I00045,C0032,Flauta traversa,Yamah,YA-377,S411814,Ébano,1991-03-03
+I00046,C0032,Saxofón,Keilwerth,KE-903,No disponible,Sintético,2015-09-16
+I00047,C0033,Clarinete,Buffet Crampon,BU-773,S929860,Grenadilla,
+I00048,C0034,Clarinete,,YA-784,S419503,Grenadilla,
+I00049,C0035,Clarinete,Buffet Crampon,BU-819,S591372,Grenadilla,2017-05-18
+I00050,C0036,Flauta traversa,Jupiter,JU-635,S386597,Grenadilla,2020-11-29
+I00051,C0037,Saxofón,Selmer,SE-554,S562667,Sintético,2016-03-05
+I00052,C0037,Fagot,Yamaha,YA-380,S443568,Arce,2010-01-10
+I00053,C0037,flauta,Armstrong,AR-186,S305938,Ébano,
+I00054,C0038,Flauta traversa,Yamaha,YA-263,S790677,Sintético,2014-12-25
+I00055,C0039,Flauta traversa,Yamaha,YA-685,No disponible,Ébano,2008-09-28
+I00056,C0040,Clarinete,Leblanc,LE-838,No disponible,Sintético,1990-11-24
+I00057,C0041,Fagot,Yamaha,YA-912,S557218,Arce,2014-08-25
+I00058,C0042,Saxofón,Conn,CO-231,S378902,Sintético,2009-09-17
+I00059,C0042,Clarinete,Leblanc,LE-380,S741707,Sintético,2000-02-18
+I00060,C0043,Flauta traversa,Jupiter,JU-775,S320102,Ébano,2013-07-11
+I00061,C0044,Flauta traversa,Gemeinhardt,GE-651,S468938,Sintético,2023-01-11
+I00062,C0045,Clarinete Sib,Yamaha,YA-987,S899713,Grenadilla,1999-07-24
+I00063,C0045,Clarinete,Jupiter,JU-489,S134090,Grenadilla,2022-03-21
+I00064,C0046,Clarinete,Jupiter,JU-209,S612874,Grenadilla,1997-08-30
+I00065,C0047,Flauta traversa,Pearl,PE-897,S931017,Sintético,2010-02-05
+I00066,C0047,Flauta traversa,Armstrong,,No disponible,Sintético,2002-08-26
+I00067,C0048,Saxofón,Conn,CO-673,S861497,Sintético,
+I00068,C0049,flauta trav.,Gemeinhardt,GE-300,S426174,Ébano,
+I00069,C0049,Clarinete,Selmer,SE-635,S584972,Sintético,2013-12-24
+I00070,C0050,Flauta traversa,Jupite,JU-886,S178968,Grenadilla,2000-06-26
+I00071,C0051,Flauta traversa,Jupiter,JU-888,S933344,Ébano,
+I00072,C0052,Saxofón,Conn,,S333996,Sintético,2016-09-09
+I00073,C0053,Flauta traversa,Jupiter,JU-306,S516954,Ébano,1996-01-03
+I00074,C0053,Clarinete,Jupiter,JU-220,S316591,Grenadilla,1991-05-25
+I00075,C0054,Clarinete,Yamaha,YA-542,S136721,Ébano,1991-05-31
+I00076,C0055,Saxofón,Conn,CO-384,No disponible,Sintético,2008-04-07
+I00077,C0056,Flauta traversa,Armstrong,AR-814,S920588,Ébano,2023-08-30
+I00078,C0056,Clarinete,Yamaha,YA-538,S590665,Grenadilla,1994-07-27
+I00079,C0057,Oboe,Loree,LO-901,S286235,,2016-11-01
+I00080,C0058,CLARINETE,Leblanc,LE-323,S845033,Grenadilla,
+I00081,C0059,Fagot,Schreiber,SC-755,S628918,Arce,2000-01-25
+I00082,C0060,OBOE,Yamaha,YA-763,S470274,Grenadilla,2002-03-15
+I00083,C0061,Clarinete,Selmer,SE-984,S848101,Grenadilla,1992-11-29
+I00084,C0061,Clarinete,Jupiter,JU-780,S809751,Sintético,
+I00085,C0062,Saxofón,Keilwerth,KE-172,S509942,Sintético,1999-02-10
+I00086,C0063,Clarinete,Leblanc,LE-885,No disponible,Grenadilla,1992-03-28
+I00087,C0064,Oboe,Yamaha,,S400745,Ébano,
+I00088,C0065,Saxofón,Jupiter,JU-495,S376527,Sintético,2021-11-19
+I00089,C0066,Saxofón,Keilwerth,KE-954,S402598,Sintético,
+I00090,C0066,Clarinete,Selmer,SE-965,S227035,Sintético,1992-12-25
+I00091,C0067,Flauta traversa,Gemeinhardt,,S427995,Ébano,2007-10-23
+I00092,C0067,Flauta traversa,Yamaha,,S226795,Ébano,2019-12-28
+I00093,C0068,Flauta traversa,Armstrong,AR-342,S291946,Grenadilla,2014-04-04
+I00094,C0069,Oboe,Yamaha,YA-834,S250880,Ébano,2001-04-11
+I00095,C0069,Saxofón,,YA-113,S258094,Sintético,2000-08-07
+I00096,C0070,Saxofón,Conn,CO-104,S145889,Sintético,1995-09-24
+I00097,C0071,Saxofón,Conn,CO-145,S131500,Sintético,
+I00098,C0072,Oboe,Howarth,HO-540,S876788,Grenadilla,2019-01-11
+I00099,C0073,Clarinete,Buffet Crampon,BU-539,S214036,Ébano,2008-05-23
+I00100,C0074,Saxofón,Selmer,SE-106,No disponible,Sintético,2012-10-23
+I00101,C0075,Clarinete,Buffet Crampon,BU-292,S389857,Ébano,1992-01-05
+I00102,C0075,Saxofón,Jupiter,,S212531,Sintético,2022-02-23
+I00103,C0076,Flauta traversa,Yamaha,YA-666,S988604,Grenadilla,1996-07-19
+I00104,C0077,Saxofón,Yamah,YA-246,S526628,Sintético,2021-10-11
+I00105,C0078,Clarinete,Selmer,SE-627,S114768,Grenadilla,2000-10-22
+I00106,C0078,Flauta traversa,Jupiter,JU-798,No disponible,Ébano,1992-08-12
+I00107,C0079,Flauta traversa,Armstrong,AR-233,S347305,Sintético,2017-09-24
+I00108,C0079,Flauta traversa,Jupiter,JU-596,S112770,Grenadilla,1994-06-27
+I00109,C0080,Clarinete,Yamaha,YA-459,S203304,Grenadilla,1993-06-06
+I00110,C0081,Saxofón,Keilwerth,KE-500,S151091,Sintético,2023-12-05
+I00111,C0081,Flauta traversa,Armstrong,AR-304,S225850,Ébano,
+I00112,C0082,OBOE,Fox,FO-610,S371732,Ébano,
+I00113,C0082,Clarinete,Leblanc,LE-170,S503417,Ébano,2016-03-13
+I00114,C0083,Saxofón,Keilwerth,KE-161,No disponible,Sintético,2019-09-11
+I00115,C0084,Saxofón,Yamaha,YA-172,No disponible,Sintético,
+I00116,C0084,fagot,Yamaha,YA-292,S446967,Arce,1991-12-14
+I00117,C0085,Oboe,Fox,FO-975,S440295,Grenadilla,2013-01-14
+I00118,C0086,Fagot,Heckel,HE-384,S278419,Arce,
+I00119,C0087,Flauta traversa,Jupiter,JU-401,No disponible,Grenadilla,2009-08-21
+I00120,C0088,Clarinete,Jupiter,JU-953,S152001,Sintético,2021-11-10
+I00121,C0088,Flauta traversa,Yamaha,YA-242,S231485,Sintético,2012-07-18
+I00122,C0089,Clarinete,Jupiter,JU-728,S974442,Sintético,
+I00123,C0090,Otro,Armstrong,AR-720,No disponible,Sintético,
+I00124,C0091,Saxofón,Keilwerth,KE-518,No disponible,Sintético,1998-05-22
+I00125,C0092,Saxofón,Conn,CO-954,S899286,Sintético,2016-05-13
+I00126,C0092,Saxofón,Selmer,,S396645,,2005-12-12
+I00127,C0092,CLARINETE,Buffet Crampon,BU-501,S516679,Ébano,1999-02-15
+I00128,C0093,Clarinete,Jupiter,JU-380,S835991,Ébano,2012-06-10
+I00129,C0094,Saxofón,Conn,CO-672,S689267,Sintético,2013-12-15
+I00130,C0095,Flauta traversa,Yamaha,YA-443,No disponible,Grenadilla,2021-01-25
+I00131,C0095,Clarinete,Selmer,SE-865,No disponible,Grenadilla,1997-04-10
+I00132,C0096,Flauta traversa,Pearl,PE-470,S911493,Ébano,1990-03-12
+I00133,C0097,Flauta traversa,Armstrong,AR-348,S328116,Ébano,2004-07-12
+I00134,C0098,Flauta traversa,Armstrong,AR-681,No disponible,Grenadilla,2012-01-14
+I00135,C0099,Flauta traversa,Armstrong,AR-391,S868250,Ébano,2003-12-18
+I00136,C0100,Saxofón,Keilwerth,,S482532,Sintético,2020-11-27
+I00137,C0101,Oboe,Fox,FO-886,S947924,Grenadilla,2017-10-08
+I00138,C0102,Clarinete,Leblanc,LE-882,S123847,Sintético,2008-01-16
+I00139,C0103,Clarinete,Selmer,SE-373,S896139,Sintético,1991-02-13
+I00140,C0104,Clarinete Sib,Yamaha,YA-114,S282662,,1997-06-06
+I00141,C0105,Flauta traversa,Yamaha,YA-127,S346781,Sintético,2004-07-10
+I00142,C0106,Saxofón,Conn,CO-571,S910180,Sintético,1992-10-12
+I00143,C0107,Clarinete,,LE-776,S907438,Sintético,1992-05-13
+I00144,C0108,flauta trav.,Pearl,PE-786,S878616,Ébano,2023-03-26
+I00145,C0108,Flauta traversa,Yamaha,YA-376,S902991,Ébano,2007-08-30
+I00146,C0109,Clarinete,Yamaha,YA-161,No disponible,Sintético,1998-10-11
+I00147,C0110,Saxofón,,SE-671,S760221,Sintético,2006-12-18
+I00148,C0111,Clarinete,Buffet Crampon,BU-122,No disponible,Sintético,2007-04-30
+I00149,C0112,Saxofón,Yamaha,YA-403,No disponible,Sintético,1994-12-13
+I00150,C0113,Saxofón,Keilwerth,KE-492,S396739,Sintético,
+I00151,C0114,Flauta traversa,Pearl,,S732160,,
+I00152,C0114,Saxofón,Selmer,SE-524,S534203,Sintético,2015-08-31
+I00153,C0115,Saxofón,Selme,SE-476,No disponible,Sintético,2003-05-31
+I00154,C0115,Flauta traversa,Pearl,PE-890,S130513,Ébano,1999-11-17
+I00155,C0116,Clarinete,Selmer,SE-950,S466135,Grenadilla,2020-07-20
+I00156,C0117,Clarinete,Buffet Crampon,,S467615,Grenadilla,2001-10-30
+I00157,C0118,Saxofón,Selme,SE-590,S569195,Sintético,1999-03-27
+I00158,C0119,Fagot,Fox,FO-500,S119288,Arce,2022-06-15
+I00159,C0120,Flauta traversa,Jupiter,,No disponible,Grenadilla,2003-05-02
+I00160,C0121,Clarinete,Yamaha,YA-602,No disponible,,
+I00161,C0122,Clarinete,Buffet Crampon,BU-330,S825928,Sintético,2012-12-20
+I00162,C0123,Flauta traversa,Pearl,,S432236,Grenadilla,1997-10-06
+I00163,C0124,Flauta traversa,Armstrong,AR-344,S718184,Ébano,2018-01-18
+I00164,C0124,Clarinete,Buffet Crampon,BU-290,S158768,Grenadilla,2022-12-25
+I00165,C0124,Clarinete,Leblanc,LE-163,S565152,Grenadilla,2006-07-16
+I00166,C0125,Clarinete,Jupiter,JU-177,No disponible,Sintético,1999-12-01
+I00167,C0125,flauta,Jupiter,JU-657,No disponible,Grenadilla,2003-09-13
+I00168,C0126,Saxofón,Keilwerth,KE-399,No disponible,Sintético,2000-10-29
+I00169,C0127,Saxofón,Keilwerth,KE-117,S581868,Sintético,1991-03-30
+I00170,C0128,Flauta traversa,Armstrong,AR-546,S428696,Sintético,2023-02-04
+I00171,C0129,Otro,Armstrong,AR-415,No disponible,Grenadilla,
+I00172,C0130,Oboe,Howarth,,S465485,Grenadilla,2023-08-06
+I00173,C0131,Clarinete,Selme,SE-720,S832329,Ébano,2017-11-26
+I00174,C0132,Corno inglés,Yamaha,,S583789,Grenadilla,1999-08-26
+I00175,C0133,Oboe,Yamaha,,S411151,Ébano,1999-05-25
+I00176,C0134,Flauta traversa,PEARL,PE-168,No disponible,Grenadilla,2023-11-07
+I00177,C0135,Flauta traversa,Gemeinhard,GE-798,S452628,Ébano,2000-04-20
+I00178,C0135,Otro,Yamaha,YA-129,S789985,Sintético,2007-12-23
+I00179,C0136,Oboe,Yamaha,YA-900,S787690,Ébano,1990-09-28
+I00180,C0137,Saxofón,Yamaha,YA-212,No disponible,Sintético,2018-10-25
+I00181,C0137,Saxofón,Conn,CO-422,S498153,Arce,
+I00182,C0137,Oboe,Yamaha,YA-644,S332068,Grenadilla,2016-10-03
+I00183,C0138,Clarinete,Jupiter,JU-925,S415720,Sintético,
+I00184,C0139,Fagot,Schreiber,SC-229,S889055,Arce,1991-04-06
+I00185,C0140,Fagot,Yamaha,YA-720,S822310,Arce,
+I00186,C0141,Flauta traversa,,PE-324,No disponible,Grenadilla,1991-04-30
+I00187,C0141,Fagot,Heckel,HE-667,S297822,Arce,2017-03-16
+I00188,C0142,Clarinete,Buffet Crampon,BU-867,S765320,Sintético,2016-10-25
+I00189,C0143,Saxofón,Conn,CO-516,S902230,Arce,2006-10-09
+I00190,C0144,Clarinete,Jupiter,JU-277,S169760,Sintético,2017-07-05
+I00191,C0145,Saxofón,Conn,CO-714,S104377,Arce,2014-09-05
+I00192,C0145,Saxofón,Selmer,SE-563,S483583,Arce,2016-02-05
+I00193,C0146,Flauta traversa,Pearl,PE-168,S410169,Ébano,2004-08-12
+I00194,C0146,Clarinete,Buffet Crampon,BU-424,S429516,Grenadilla,
+I00195,C0147,Saxofón,Conn,CO-391,S378277,Arce,2008-08-03
+I00196,C0147,Otro,Fox,FO-812,S896542,Grenadilla,
+I00197,C0148,Oboe,Howarth,HO-568,No disponible,Grenadilla,1990-08-30
+I00198,C0149,Flauta traversa,Pearl,PE-110,S858742,Ébano,1999-03-26
+I00199,C0150,Fagot,Fox,FO-519,S235160,Arce,1997-02-20
+I00200,C0151,Clarinete,Yamaha,YA-148,S960342,Sintético,2001-11-14
+I00201,C0152,Clarinete,Selmer,SE-448,S828684,Grenadilla,1990-05-24
+I00202,C0152,Flauta traversa,,AR-984,S303221,Ébano,2007-11-28
+I00203,C0153,Saxofón,Yamaha,YA-766,S906523,Sintético,2019-07-15
+I00204,C0153,Fagot,Yamaha,YA-725,S362173,Arce,1998-02-19
+I00205,C0154,Flauta traversa,Yamaha,YA-147,S605546,Ébano,2021-01-15
+I00206,C0155,Flauta traversa,Pearl,PE-107,No disponible,Grenadilla,1990-08-07
+I00207,C0156,Saxofón,Selmer,SE-214,S758077,Sintético,2020-02-09
+I00208,C0157,Fagot,Yamaha,YA-264,S641032,Arce,1999-10-25
+I00209,C0158,Clarinet,Jupiter,,S162074,Sintético,1996-08-12
+I00210,C0159,Clarinete,Yamaha,YA-916,S881967,Sintético,2019-03-18
+I00211,C0160,Clarinete,Yamaha,YA-875,S985971,Ébano,
+I00212,C0161,Flauta traversa,Gemeinhardt,GE-666,S652047,Ébano,
+I00213,C0162,Clarinete,Buffet Crampon,BU-946,S211862,Grenadilla,2021-07-24
+I00214,C0163,Flauta traversa,Armstrong,,No disponible,Sintético,2004-01-16
+I00215,C0164,Clarinete,Selmer,SE-461,S418016,,2009-01-20
+I00216,C0165,Fagot,Schreiber,SC-612,S409228,Arce,
+I00217,C0166,Flauta traversa,Pearl,PE-330,No disponible,Ébano,2005-07-22
+I00218,C0166,Oboe,Loree,LO-278,S322749,Grenadilla,
+I00219,C0167,Saxofón,Conn,CO-300,S738548,Arce,
+I00220,C0167,Clarinete,Buffet Crampon,BU-596,S181017,Grenadilla,2015-08-06
+I00221,C0168,Saxofón,Jupiter,JU-831,S765314,Arce,2000-03-28
+I00222,C0169,Flauta Traversa,Yamaha,YA-391,S409228,Grenadilla,2011-09-12
+I00223,C0170,Flauta Traversa,Yamaha,YA-725,S728294,Ébano,1992-05-19
+I00224,C0171,Clarinete,Buffet Crampon,BU-644,S127956,Ébano,2019-01-29
+I00225,C0172,Clarinete,Selmer,SE-597,S586910,Grenadilla,2018-05-08
+I00226,C0173,Flauta traversa,Yamah,YA-542,S448519,Sintético,1999-04-03
+I00227,C0174,Oboe,Yamaha,YA-289,S989698,Ébano,2020-11-07
+I00228,C0175,Otro,Yamaha,YA-908,No disponible,Sintético,2001-12-08
+I00229,C0176,Flauta traversa,Pearl,PE-318,S835938,,1990-12-06
+I00230,C0176,Flauta traversa,Pearl,PE-417,S441967,Sintético,1997-12-01
+I00231,C0177,Otro,Armstrong,AR-102,No disponible,Sintético,2010-08-15
+I00232,C0178,Saxofón,Keilwerth,KE-972,No disponible,Sintético,1999-11-12
+I00233,C0179,Saxofón,Jupiter,,S200418,Arce,2009-06-23
+I00234,C0180,Clarinete,Selmer,SE-245,S482658,Ébano,2003-02-09
+I00235,C0181,Saxofón,Yamaha,YA-530,S127659,Sintético,1996-10-24
+I00236,C0182,Clarinete,Leblanc,LE-267,S129572,Ébano,2008-10-13
+I00237,C0183,Clarinete,Leblan,LE-889,No disponible,Ébano,2015-04-15
+I00238,C0183,Oboe,Yamaha,YA-179,S158982,,1991-09-14
+I00239,C0184,Oboe,Fox,FO-680,S214017,Grenadilla,2014-08-03
+I00240,C0185,Saxofón,,KE-104,No disponible,Arce,
+I00241,C0186,Saxofón,Jupiter,JU-404,S855597,Arce,2023-09-30
+I00242,C0186,Flauta traversa,Jupiter,JU-208,S260728,Ébano,2017-08-21
+I00243,C0187,Oboe,Fox,FO-550,No disponible,Grenadilla,2010-01-22
+I00244,C0188,Flauta traversa,Gemeinhardt,GE-230,No disponible,Ébano,2010-07-23
+I00245,C0189,Saxofón,Keilwerth,KE-878,S841466,Sintético,
+I00246,C0189,Oboe,Loree,,S140514,Grenadilla,2001-06-13
+I00247,C0190,Flauta traversa,,JU-970,S182633,Sintético,
+I00248,C0191,Flauta Traversa,Gemeinhardt,GE-261,S815678,Sintético,
+I00249,C0191,Flauta traversa,Yamaha,YA-126,S728345,Sintético,2023-01-26
+I00250,C0192,Saxofón,Selmer,SE-285,S610406,Sintético,2020-09-11
+I00251,C0192,Clarinete Sib,Leblanc,LE-234,S638038,Sintético,2003-04-08
+I00252,C0193,Clarinete,Leblan,LE-901,S964671,Grenadilla,
+I00253,C0193,Flauta traversa,Pearl,PE-705,S651340,Ébano,1996-05-31
+I00254,C0194,Saxofón,Yamaha,YA-931,S418818,Sintético,
+I00255,C0195,Flauta traversa,Armstrong,,S767303,Grenadilla,2004-10-21
+I00256,C0196,Clarinete,Leblanc,LE-285,S164389,Ébano,
+I00257,C0197,Clarinete,Buffet Crampon,BU-655,No disponible,Sintético,2019-06-26
+I00258,C0197,Clarinete,Jupiter,JU-529,S483654,Grenadilla,2000-09-28
+I00259,C0198,Clarinete,Selmer,,S707961,Grenadilla,2004-04-04
+I00260,C0198,Clarinete,Selmer,SE-634,S111586,Grenadilla,2009-03-24
+I00261,C0199,Flauta traversa,Jupiter,JU-144,No disponible,Ébano,2015-11-11
+I00262,C0200,Clarinete,Yamaha,YA-800,S397000,Sintético,1993-10-08
+I00263,C0200,Clarinete,Selmer,SE-531,S850640,Grenadilla,
+I00264,C0200,Otro,Armstrong,,S442249,Sintético,2017-03-02
+I00265,C0201,Saxofón,Keilwerth,KE-179,S388605,Sintético,2016-02-04
+I00266,C0202,Saxofón,Conn,CO-674,S324785,Sintético,
+I00267,C0203,Saxofón,Keilwerth,,S125136,Sintético,2004-05-24
+I00268,C0204,Clarinete,Selmer,SE-425,No disponible,Grenadilla,2005-02-15
+I00269,C0205,Clarinete,Jupiter,JU-509,S276924,Sintético,2006-06-25
+I00270,C0206,Oboe,Howarth,HO-277,No disponible,Ébano,2022-08-23
+I00271,C0207,Flauta traversa,Armstrong,AR-680,S420464,Grenadilla,1998-01-03
+I00272,C0207,Clarinete,Leblanc,,S810152,Sintético,1999-05-26
+I00273,C0207,Flauta traversa,Gemeinhardt,GE-948,S196138,Sintético,2009-02-07
+I00274,C0208,Flauta traversa,Yamah,YA-391,No disponible,Sintético,1997-09-23
+I00275,C0209,Flauta traversa,Jupiter,JU-457,S954404,Ébano,
+I00276,C0210,Clarinete,Selmer,SE-914,S845033,Grenadilla,2005-11-18
+I00277,C0211,Clarinete,Leblanc,LE-395,S329847,Grenadilla,2022-10-24
+I00278,C0212,Clarinete,Jupiter,JU-338,S556004,Ébano,
+I00279,C0212,Oboe,Howarth,HO-448,S991010,Ébano,
+I00280,C0212,Saxofón,Selmer,SE-879,S967594,Sintético,
+I00281,C0213,Saxofón,Jupiter,JU-323,S161722,Arce,
+I00282,C0214,Clarinete,Jupiter,JU-139,S763118,Sintético,
+I00283,C0214,Flauta traversa,Jupiter,JU-154,S843078,Grenadilla,2001-05-04
+I00284,C0215,Saxofón,Selmer,,No disponible,Sintético,
+I00285,C0216,Flauta traversa,Jupiter,JU-908,No disponible,Grenadilla,2003-07-28
+I00286,C0217,Oboe,Fox,,S172454,Grenadilla,2023-11-28
+I00287,C0218,Clarinete,Yamaha,YA-756,S769380,Grenadilla,2001-09-15
+I00288,C0218,Clarinete,Leblanc,LE-192,S140090,Sintético,2023-07-16
+I00289,C0218,Saxofón,Selmer,SE-305,S171446,Sintético,1993-03-14
+I00290,C0219,Saxofón,Jupiter,JU-507,S337768,Sintético,2000-11-02
+I00291,C0219,Flauta traversa,Gemeinhardt,GE-275,S179242,Sintético,2020-06-01
+I00292,C0220,clarinete,Leblanc,LE-626,S374663,Sintético,2021-03-22
+I00293,C0221,Clarinete,Leblanc,LE-419,S302959,Sintético,1993-10-18
+I00294,C0222,Saxofón,Selmer,SE-694,S908690,Arce,2008-01-17
+I00295,C0223,Oboe,Loree,LO-219,S101891,Grenadilla,2017-06-08
+I00296,C0224,Clarinete,Buffet Crampon,BU-132,S423478,Grenadilla,2001-11-13
+I00297,C0224,Flauta traversa,Pearl,PE-391,S698142,,2020-04-02
+I00298,C0224,Oboe,Yamaha,YA-236,S178662,Ébano,
+I00299,C0224,Saxofón,Yamaha,YA-786,S409458,Arce,2022-10-05
+I00300,C0225,Clarinete,Leblanc,LE-332,S164568,Grenadilla,2013-02-15
+I00301,C0226,Flauta traversa,Armstrong,AR-180,S465752,Ébano,2005-04-08
+I00302,C0227,Oboe,Fox,FO-347,S572311,Ébano,1994-10-31
+I00303,C0227,Clarinete Sib,Selmer,,S628810,Grenadilla,
+I00304,C0228,Clarinete,Yamaha,,S299804,Grenadilla,1990-01-22
+I00305,C0229,Flauta traversa,Jupiter,JU-244,S448481,Ébano,2022-07-10
+I00306,C0230,Flauta traversa,Armstrong,AR-681,S565813,Grenadilla,2004-07-29
+I00307,C0231,flauta trav.,Armstron,AR-993,S347305,Sintético,1991-05-12
+I00308,C0232,Flauta traversa,Armstrong,AR-341,S166816,Grenadilla,
+I00309,C0233,Flauta traversa,Jupiter,JU-312,S248103,Ébano,2006-05-30
+I00310,C0234,Clarinete Sib,Yamaha,YA-794,S257998,Ébano,2023-04-04
+I00311,C0234,Clarinete,Buffet Crampon,BU-420,S722868,Grenadilla,2021-03-25
+I00312,C0235,Saxofón,Keilwerth,,S216281,Sintético,2022-08-17
+I00313,C0236,Flauta traversa,Pearl,PE-689,S394295,Ébano,
+I00314,C0237,Flauta traversa,Pearl,PE-565,S451377,Ébano,2019-05-24
+I00315,C0238,Saxofón,Jupiter,JU-846,S231732,Sintético,2005-05-12
+I00316,C0239,Saxofón,Keilwerth,KE-744,S309985,Arce,1991-09-16
+I00317,C0240,Saxofón,Jupiter,JU-720,S440395,Sintético,2021-07-09
+I00318,C0241,Fagot,Schreiber,SC-997,S777145,Arce,2004-11-13
+I00319,C0242,Saxofón,Keilwerth,KE-410,S736798,Arce,2003-11-23
+I00320,C0242,Flauta traversa,Jupiter,JU-455,S137091,Sintético,2014-04-24
+I00321,C0243,Flauta traversa,Gemeinhardt,GE-732,S477170,Ébano,2020-09-09
+I00322,C0243,Clarinete,Selmer,SE-177,S317380,Ébano,2006-07-17
+I00323,C0244,Saxofón,Conn,CO-135,S297350,Arce,2017-11-12
+I00324,C0244,Clarinete,Yamaha,YA-871,No disponible,Grenadilla,2007-09-09
+I00325,C0245,Clarinete,Leblanc,,S429788,Ébano,1993-09-19
+I00326,C0245,Saxofón,Conn,CO-302,S791996,Arce,1995-11-17
+I00327,C0246,Clarinete,Selmer,SE-430,S960457,Grenadilla,2008-02-13
+I00328,C0247,Saxofón,Selmer,SE-273,S127051,Sintético,2021-05-17
+I00329,C0248,Saxofón,Selmer,,S343667,Arce,1991-12-21
+I00330,C0248,Saxofón,Jupite,JU-577,S876894,Arce,2012-11-18
+I00331,C0248,Clarinete,Leblanc,LE-516,S367497,,2012-01-24
+I00332,C0249,Clarinete,Buffet Crampon,BU-821,No disponible,Sintético,2009-09-12
+I00333,C0249,Flauta traversa,Gemeinhardt,GE-770,No disponible,Ébano,2011-08-29
+I00334,C0250,Otro,Yamaha,YA-545,S748495,Grenadilla,1999-12-10
+I00335,C0250,Flauta traversa,Jupiter,JU-530,S263355,Ébano,2012-09-20
+I00336,C0251,Clarinete,Jupiter,,S562534,Sintético,1998-11-05
+I00337,C0252,Saxofón,Jupiter,JU-369,S760932,Sintético,2009-02-22
+I00338,C0253,Saxofón,Yamaha,YA-778,S291479,Sintético,2023-01-05
+I00339,C0254,Flauta traversa,Armstrong,AR-917,S543685,Ébano,1995-01-28
+I00340,C0255,Saxofón,Selmer,SE-849,No disponible,Sintético,2003-03-15
+I00341,C0256,Saxofón,Jupiter,JU-131,S891498,Sintético,
+I00342,C0257,Fagot,Fox,FO-497,S778212,Arce,2004-04-10
+I00343,C0258,Flauta traversa,Gemeinhardt,GE-254,S538027,Grenadilla,1996-12-03
+I00344,C0259,Clarinete,Yamaha,YA-381,S706654,Ébano,2003-10-19
+I00345,C0260,Saxofon,Selme,,S984423,Sintético,1990-09-11
+I00346,C0260,Otro,Yamaha,YA-289,S984882,Sintético,2005-05-26
+I00347,C0260,Clarinete,Jupiter,JU-611,S273416,Sintético,
+I00348,C0261,Clarinete,Selmer,SE-811,S257015,Sintético,2012-04-17
+I00349,C0261,Otro,Armstrong,AR-430,S220330,Grenadilla,1995-07-22
+I00350,C0262,Fagot,Yamaha,YA-141,S687462,Arce,1994-09-19
+I00351,C0263,Saxofón,Conn,CO-812,S802583,Sintético,2024-03-16
+I00352,C0264,Fagot,Schreiber,SC-266,No disponible,Arce,1992-10-06
+I00353,C0265,Oboe,Howarth,HO-880,S789162,Grenadilla,2016-02-24
+I00354,C0266,Clarinete,Selmer,SE-941,S447072,Sintético,2024-02-07
+I00355,C0266,Saxofón,CONN,CO-301,No disponible,Sintético,2013-07-18
+I00356,C0267,Fagot,Yamaha,YA-285,S987527,Arce,2009-04-07
+I00357,C0268,Clarinete,Jupiter,JU-675,S581042,Sintético,2018-09-02
+I00358,C0268,Clarinete,Selmer,SE-199,S221737,Grenadilla,2016-06-08
+I00359,C0269,Saxofon,Jupiter,JU-544,S892820,Sintético,2020-03-30
+I00360,C0270,Flauta traversa,Jupiter,JU-290,S644839,Ébano,1992-06-26
+I00361,C0270,Clarinete,Leblanc,LE-986,S765035,Ébano,2012-06-18
+I00362,C0271,Otro,Yamaha,YA-464,S324574,Grenadilla,2000-03-09
+I00363,C0272,Flauta Traversa,Pearl,PE-838,S574787,Ébano,1990-02-11
+I00364,C0273,Clarinete Sib,Jupiter,JU-483,S114484,Grenadilla,2006-10-19
+I00365,C0274,Saxofón,Keilwerth,KE-932,S610435,Arce,
+I00366,C0275,Flauta traversa,Armstrong,AR-403,S859233,Grenadilla,2021-07-16
+I00367,C0275,Oboe,Fox,FO-749,S596355,Grenadilla,2011-07-30
+I00368,C0276,Saxofón,Keilwerth,KE-806,S785885,Sintético,1995-12-25
+I00369,C0276,Flauta traversa,Pearl,PE-396,S759231,Ébano,2010-06-26
+I00370,C0277,Saxofón,Conn,CO-596,S502368,Sintético,2009-06-14
+I00371,C0278,Oboe,Yamaha,YA-381,S887132,Grenadilla,2020-10-01
+I00372,C0278,flauta trav.,Pearl,,S160001,Ébano,2005-05-12
+I00373,C0278,Clarinete,Leblanc,LE-938,S244668,Grenadilla,2017-03-09
+I00374,C0279,Flauta traversa,Yamaha,YA-240,S661990,Sintético,2012-01-22
+I00375,C0279,Saxofón,Yamaha,YA-824,S106998,Sintético,2017-10-08
+I00376,C0280,Clarinete,Yamaha,YA-239,S458519,Ébano,2011-05-12
+I00377,C0280,Clarinete,Selmer,SE-670,S560654,Ébano,2020-11-29
+I00378,C0281,Oboe,Fox,FO-632,S604314,Grenadilla,
+I00379,C0282,Flauta traversa,Gemeinhardt,,S118447,Grenadilla,
+I00380,C0282,Otro,Armstrong,AR-301,S389555,Sintético,1995-06-06
+I00381,C0283,Saxofón,Yamaha,YA-480,No disponible,Sintético,
+I00382,C0284,Saxofón,Jupiter,JU-372,S554986,Sintético,1996-03-31
+I00383,C0285,Saxofón,Keilwerth,KE-647,S336035,Sintético,2016-03-21
+I00384,C0285,Flauta traversa,Yamaha,YA-487,S622866,Ébano,
+I00385,C0285,Clarinete,Buffet Crampon,BU-715,S946818,Sintético,1991-03-29
+I00386,C0286,fagot,Yamaha,YA-600,S454329,Arce,1990-12-28
+I00387,C0287,Flauta traversa,Yamaha,,S760402,Ébano,
+I00388,C0288,Saxofón,Jupiter,,S368696,Sintético,2018-03-29
+I00389,C0288,Saxofón,Keilwerth,KE-874,S572334,Sintético,2018-11-04
+I00390,C0289,Fagot,Schreiber,SC-364,S771258,Arce,2020-08-08
+I00391,C0290,Clarinete,Buffet Crampon,BU-610,S187656,Sintético,2007-12-01
+I00392,C0291,Flauta traversa,Pearl,PE-107,S850251,Grenadilla,
+I00393,C0292,Saxofón,Conn,CO-290,S815050,Sintético,2015-07-02
+I00394,C0293,Clarinete,Selmer,SE-135,S146008,Grenadilla,
+I00395,C0293,Clarinete,Jupiter,JU-247,S252388,Ébano,
+I00396,C0294,Clarinete,Leblanc,LE-541,No disponible,Grenadilla,1997-09-06
+I00397,C0295,Clarinete,Jupiter,JU-434,S627496,Grenadilla,2006-11-30
+I00398,C0296,Clarinete,Yamaha,YA-540,S877193,Grenadilla,2007-04-10
+I00399,C0296,Flauta traversa,Armstrong,AR-645,S634875,Grenadilla,1999-06-04
+I00400,C0297,Clarinete,Yamaha,YA-608,S674206,Grenadilla,2018-07-19
+I00401,C0298,Clarinete,Jupiter,JU-146,S850967,Grenadilla,2004-04-30
+I00402,C0299,OBOE,Yamaha,YA-757,S946956,,2009-07-05
+I00403,C0299,Clarinete,Jupiter,JU-512,No disponible,Grenadilla,2004-04-13
+I00404,C0299,Saxofón,Jupiter,,S912627,Sintético,2012-06-06
+I00405,C0300,Saxofón,Jupiter,JU-959,S684773,Sintético,2022-03-07
+I00406,C0300,Flauta traversa,Jupiter,JU-184,S857969,Sintético,2000-04-22
+I00407,C0301,Corno inglés,Fox,FO-211,S207291,Grenadilla,1999-01-26
+I00408,C0302,Flauta traversa,Yamah,YA-874,S465789,Grenadilla,2008-01-02
+I00409,C0303,Oboe,Yamah,YA-818,S637413,Grenadilla,1992-02-15
+I00410,C0304,Clarinete,Buffet Crampon,,No disponible,,2024-03-01
+I00411,C0305,Saxofón,Selmer,,S976554,Sintético,2008-08-23
+I00412,C0305,Flauta traversa,Jupiter,JU-185,S784900,Ébano,1991-06-26
+I00413,C0306,Oboe,Fox,,S153851,Grenadilla,2005-12-27
+I00414,C0307,Flauta traversa,Yamaha,YA-403,No disponible,Grenadilla,2015-06-11
+I00415,C0308,Oboe,Fox,FO-253,S803025,Grenadilla,2011-12-20
+I00416,C0308,Sax,Yamaha,YA-555,S653078,Sintético,2008-03-28
+I00417,C0308,Clarinete,Yamaha,YA-731,S187150,Ébano,2011-09-23
+I00418,C0309,Clarinete,Selmer,SE-173,S600388,Grenadilla,1991-02-10
+I00419,C0309,Flauta traversa,Jupiter,JU-612,S854287,Ébano,
+I00420,C0310,Flauta traversa,Gemeinhardt,GE-983,S152230,Ébano,1997-09-07
+I00421,C0311,Saxofón,Selmer,SE-503,No disponible,Sintético,2008-06-01
+I00422,C0312,Clarinete,Selmer,SE-987,No disponible,Ébano,2012-05-15
+I00423,C0313,Otro,Armstrong,AR-946,S102786,Sintético,1994-08-13
+I00424,C0314,Clarinete,Buffet Crampon,BU-100,No disponible,Sintético,2000-06-27
+I00425,C0315,Oboe,Howarth,HO-550,S141266,Ébano,2017-03-30
+I00426,C0316,Saxofón,Keilwerth,KE-745,S833613,Sintético,
+I00427,C0317,Clarinete,Buffet Crampon,BU-664,S703617,,2000-05-26
+I00428,C0318,Clarinete,Buffet Crampon,BU-441,S707900,Sintético,2004-01-19
+I00429,C0319,Clarinete,Leblanc,LE-981,S178746,Grenadilla,2019-08-03
+I00430,C0319,Clarinete,Buffet Crampon,BU-698,S942092,Ébano,1991-07-13
+I00431,C0320,Flauta traversa,Yamaha,YA-491,S797592,Ébano,
+I00432,C0321,Oboe,Fox,FO-445,S908166,Grenadilla,2008-08-20
+I00433,C0321,Saxofón,Conn,CO-841,S646694,Sintético,1997-10-05
+I00434,C0321,Clarinete,Leblanc,LE-134,S159667,Grenadilla,1996-07-21
+I00435,C0321,Flauta traversa,Pearl,PE-806,S317250,,1992-09-19
+I00436,C0321,Flauta Traversa,Jupiter,JU-142,S502916,Ébano,2014-10-17
+I00437,C0321,CLARINETE,Buffet Crampon,BU-469,S629743,Grenadilla,2019-05-11
+I00438,C0321,Flauta traversa,Yamaha,YA-231,S726823,Ébano,2003-03-15
+I00439,C0321,Flauta traversa,Pearl,PE-830,S155437,Ébano,2005-04-21
+I00440,C0321,Clarinete,Yamaha,YA-425,S682624,Sintético,2007-06-10
+I00441,C0322,Flauta traversa,Pearl,PE-528,S860195,Ébano,2004-07-16
+I00442,C0322,Saxofón,Conn,CO-428,No disponible,Sintético,1992-02-14
+I00443,C0322,Fagot,Fox,FO-168,S910821,Arce,1996-06-17
+I00444,C0322,Clarinete,Yamaha,YA-685,S297240,Grenadilla,2024-04-11
+I00445,C0322,Saxofón,Jupite,JU-382,S944345,Sintético,2021-01-22
+I00446,C0322,Flauta traversa,Armstrong,AR-838,S614580,Sintético,2007-04-07
+I00447,C0322,Saxofón,Keilwerth,KE-921,S364672,Sintético,1990-02-16
+I00448,C0322,Clarinete,Jupiter,JU-834,S144881,Grenadilla,2014-01-07
+I00449,C0322,Clarinete,Selmer,SE-290,S115260,Ébano,2022-10-03
+I00450,C0323,Clarinete,Selmer,SE-566,S418315,Sintético,1998-10-18
+I00451,C0323,Clarinet,Yamaha,YA-871,S794683,Grenadilla,2016-01-10
+I00452,C0323,Clarinete,Selmer,SE-360,S437848,Grenadilla,2015-04-09
+I00453,C0323,Clarinete,Leblanc,LE-146,S532383,Sintético,
+I00454,C0323,Clarinete,Buffet Crampon,BU-613,S253261,Ébano,
+I00455,C0323,Clarinete Sib,Buffet Crampon,BU-582,S105722,,1999-01-12
+I00456,C0323,Flauta traversa,Yamaha,,S686889,Ébano,2023-05-02
+I00457,C0324,Oboe,Fox,FO-692,S917218,Ébano,2014-01-21
+I00458,C0324,Clarinete,Jupiter,JU-508,S277235,Ébano,1998-04-18
+I00459,C0324,Clarinete,Selmer,SE-845,S961450,Grenadilla,1991-07-15
+I00460,C0324,Clarinete,Selmer,SE-495,No disponible,Ébano,2005-03-14
+I00461,C0324,Flauta traversa,Jupiter,JU-583,S769904,Ébano,2003-08-02
+I00462,C0324,Oboe,Howarth,HO-741,S167137,Ébano,2020-12-09
+I00463,C0324,Saxofón,Jupiter,JU-265,S680541,,2007-06-14
+I00464,C0325,Saxofón,Selmer,SE-154,S499802,,2019-08-13
+I00465,C0325,Clarinete,Buffet Crampon,BU-978,S620286,Grenadilla,1999-07-26
+I00466,C0325,Flauta traversa,Armstrong,AR-640,S627367,Ébano,2007-02-24
+I00467,C0325,Flauta traversa,Armstrong,AR-266,S602704,Grenadilla,2005-02-07
+I00468,C0325,Oboe,Howarth,HO-113,S159856,Ébano,2006-09-22
+I00469,C0326,Flauta traversa,Armstrong,,No disponible,Grenadilla,2003-08-23
+I00470,C0326,Flauta traversa,Yamaha,,S121595,Grenadilla,2011-01-06
+I00471,C0326,Flauta traversa,Pearl,,No disponible,Grenadilla,2022-05-08
+I00472,C0326,Saxofón,Conn,CO-835,S980679,Sintético,2019-04-14
+I00473,C0326,Clarinete,Jupiter,JU-388,S350097,Ébano,2016-09-17
+I00474,C0326,Flauta traversa,Jupiter,JU-656,S183723,Sintético,2015-11-13
+I00475,C0327,Saxofón,Keilwerth,,S989795,Sintético,2012-12-08
+I00476,C0327,Clarinete,Leblanc,LE-439,S870887,Grenadilla,
+I00477,C0327,flauta trav.,Jupiter,JU-851,No disponible,Ébano,1992-11-02
+I00478,C0327,Flauta traversa,Jupiter,JU-427,S930405,Ébano,
+I00479,C0327,Clarinete,,LE-934,No disponible,Grenadilla,2016-03-03
+I00480,C0327,Saxofón,Yamah,YA-577,No disponible,,1997-09-26
+I00481,C0327,Flauta traversa,Armstrong,AR-458,S798390,Ébano,
+I00482,C0328,Clarinete,Buffet Crampo,BU-779,S945122,Grenadilla,2019-10-18
+I00483,C0328,Flauta traversa,Armstrong,,S972885,Ébano,
+I00484,C0328,Flauta traversa,Armstrong,AR-163,S827026,Grenadilla,2017-10-09
+I00485,C0328,Fagot,Yamaha,YA-797,S563528,Arce,
+I00486,C0328,Clarinete,Yamaha,YA-901,S818187,Grenadilla,2012-01-14
+I00487,C0328,Saxofón,Yamaha,YA-860,S232525,,2017-10-02
+I00488,C0328,Flauta traversa,Yamaha,YA-462,S126694,Grenadilla,
+I00489,C0329,Clarinete,Selmer,SE-915,S419998,Grenadilla,2018-03-14
+I00490,C0329,Clarinete,,,S770925,Grenadilla,2009-10-13
+I00491,C0329,Oboe,Fox,FO-186,No disponible,Grenadilla,1994-02-24
+I00492,C0329,Flauta traversa,Armstrong,AR-339,S932791,Ébano,2019-08-13
+I00493,C0329,Clarinete,Buffet Crampon,BU-311,S715349,Grenadilla,1993-08-29
+I00494,C0330,Oboe,Loree,LO-656,No disponible,Grenadilla,1998-04-01
+I00495,C0330,Clarinete,Leblanc,LE-579,S193786,Sintético,2020-01-21
+I00496,C0330,Clarinete,Selmer,SE-823,No disponible,Ébano,2024-03-12
+I00497,C0330,Flauta traversa,Gemeinhardt,GE-399,S884393,Grenadilla,2021-02-28
+I00498,C0330,Fagot,Schreiber,SC-865,S181017,Arce,2015-06-24
+I00499,C0330,Saxofón,Keilwerth,KE-209,S476778,Sintético,2009-01-18
+I00500,C0330,Saxofón,Keilwert,KE-565,S518341,Sintético,2012-09-25
+I00501,C0331,Saxofón,Conn,CO-401,S721733,,2018-02-01
+I00502,C0331,Clarinete,Selmer,SE-491,No disponible,Grenadilla,2009-11-20
+I00503,C0331,Saxofón,Jupiter,JU-910,S228411,Sintético,2005-02-14
+I00504,C0331,Flauta traversa,Jupite,JU-253,S237726,Ébano,2001-04-03
+I00505,C0331,Flauta traversa,,YA-170,S104356,Ébano,1997-11-14
+I00506,C0331,Saxofón,Yamaha,YA-730,S882129,Sintético,1993-04-20
+I00507,C0331,Flauta traversa,Jupite,JU-965,S594943,Ébano,2014-11-10
+I00508,C0331,flauta,Pearl,PE-775,S336642,,2012-11-18
+I00509,C0331,Oboe,Yamaha,YA-734,S613855,Ébano,1993-11-05
+I00510,C0331,Fagot,Schreiber,SC-927,S653759,Arce,1997-06-08
+I00511,C0332,Flauta traversa,Pearl,PE-109,S942048,Ébano,1994-08-26
+I00512,C0332,Clarinete,Selmer,SE-717,S411730,,2006-03-11
+I00513,C0332,Flauta traversa,Pearl,PE-437,S439181,Ébano,2013-11-17
+I00514,C0332,Clarinete,Selme,SE-445,S458888,Grenadilla,2019-03-02
+I00515,C0333,Oboe,Loree,,S837824,Grenadilla,2008-07-17
+I00516,C0333,Clarinete,Buffet Crampon,BU-607,S863089,Grenadilla,2013-02-24
+I00517,C0333,Flauta traversa,Yamaha,YA-936,S687414,Ébano,2020-11-27
+I00518,C0333,Flauta traversa,Gemeinhardt,GE-514,S777615,Ébano,
+I00519,C0333,Saxofón,Jupiter,JU-910,No disponible,Sintético,1998-02-15
+I00520,C0334,Saxofón,Jupiter,JU-736,S316422,Sintético,2016-05-26
+I00521,C0334,Flauta traversa,Yamaha,YA-364,S523755,Grenadilla,
+I00522,C0334,Saxofón,Selmer,SE-584,S457624,Sintético,
+I00523,C0334,Flauta traversa,PEARL,,S844028,Ébano,2022-08-22
+I00524,C0334,Saxofón,Yamaha,YA-248,S244636,Sintético,1990-07-17
+I00525,C0334,Flauta traversa,Jupiter,JU-640,S411309,Ébano,2014-07-10
+I00526,C0334,Flauta traversa,Yamaha,YA-658,S738540,Grenadilla,2002-10-04
+I00527,C0334,Clarinete,Jupiter,JU-370,No disponible,Ébano,
+I00528,C0335,Clarinete,Jupiter,JU-496,S260251,Sintético,2010-09-14
+I00529,C0335,Flauta traversa,Gemeinhardt,GE-499,S103757,Grenadilla,
+I00530,C0335,Saxofon,Keilwerth,KE-692,S319573,Sintético,2018-06-08
+I00531,C0335,Clarinete,Leblanc,LE-727,No disponible,Ébano,2011-07-27
+I00532,C0335,Flauta traversa,Pearl,PE-217,No disponible,Grenadilla,2012-12-31
+I00533,C0335,Clarinete,Selmer,SE-120,S368788,Sintético,1996-09-15
+I00534,C0335,Flauta traversa,Pearl,PE-393,S265310,Sintético,1994-09-26
+I00535,C0335,Flauta traversa,Yamaha,YA-396,No disponible,Ébano,1994-01-25
+I00536,C0335,Clarinete,Yamaha,YA-486,S773891,Grenadilla,1999-01-08
+I00537,C0335,Clarinete,Leblanc,LE-938,S621545,Grenadilla,2017-12-13
+I00538,C0336,Oboe,Loree,LO-330,S985638,Grenadilla,
+I00539,C0336,Saxofón,Jupiter,JU-851,S485046,Sintético,
+I00540,C0336,Flauta traversa,Jupiter,JU-762,S320499,Ébano,
+I00541,C0336,Clarinete,Yamaha,YA-798,S138218,Ébano,2001-09-18
+I00542,C0336,Saxofón,Keilwerth,KE-518,S124962,Sintético,2004-11-21
+I00543,C0336,Saxofón,Conn,CO-622,No disponible,Arce,2015-08-02
+I00544,C0336,Saxofón,Selmer,SE-404,No disponible,Sintético,2011-12-02
+I00545,C0337,Oboe,Loree,LO-945,No disponible,Ébano,
+I00546,C0337,Clarinete,Leblanc,LE-414,S814021,Grenadilla,2002-06-04
+I00547,C0337,Clarinete,Selmer,SE-821,S630374,Sintético,2018-10-02
+I00548,C0337,Oboe,Howarth,HO-397,S350955,Grenadilla,2004-07-20
+I00549,C0337,Clarinete,Leblanc,LE-145,S669965,Sintético,1999-04-07
+I00550,C0337,Flauta traversa,Pearl,PE-771,No disponible,Sintético,1995-08-07
+I00551,C0337,Saxofón,Yamaha,YA-988,S582442,Sintético,
+I00552,C0338,Oboe,Howarth,HO-933,S116379,Grenadilla,2011-11-14
+I00553,C0338,Flauta traversa,Armstrong,AR-110,S353176,Ébano,1993-09-25
+I00554,C0338,Fagot,Yamaha,YA-220,No disponible,Arce,1996-07-06
+I00555,C0338,Saxofón,Jupiter,JU-445,S942287,Arce,2006-10-31
+I00556,C0338,Flauta traversa,Yamaha,YA-314,S831928,Ébano,2014-01-27
+I00557,C0338,Clarinete,Jupiter,JU-206,No disponible,Grenadilla,2013-07-30
+I00558,C0338,Saxofón,Selmer,SE-575,S903998,Arce,1996-01-25
+I00559,C0338,Saxofón,Selmer,SE-920,S399236,Sintético,1992-11-30
+I00560,C0339,Saxofón,Conn,CO-414,S978257,Sintético,2011-01-12
+I00561,C0339,Oboe,Yamaha,YA-264,S181607,Ébano,1999-01-13
+I00562,C0339,Flauta traversa,Armstrong,AR-473,S147697,Sintético,2014-09-09
+I00563,C0339,Oboe,Howarth,HO-635,S900661,Grenadilla,1993-04-05
+I00564,C0339,Saxofón,Selmer,SE-535,S842140,Sintético,2012-01-19
+I00565,C0339,Flauta traversa,Jupiter,JU-352,S469875,Grenadilla,1999-02-06
+I00566,C0340,Saxofón,Yamaha,YA-225,S165052,Sintético,2011-07-05
+I00567,C0340,Clarinete,Selmer,SE-386,S932973,Ébano,2018-02-13
+I00568,C0340,Flauta traversa,Gemeinhardt,GE-495,S662610,Ébano,2008-12-19
+I00569,C0340,Flauta traversa,Armstrong,AR-930,S266925,Grenadilla,
+I00570,C0340,Saxofón,Selmer,,S378682,Sintético,2018-09-27
+I00571,C0340,Saxofón,Conn,CO-800,No disponible,Arce,
+I00572,C0340,Clarinete,Jupiter,JU-601,S910661,Sintético,
+I00573,C0340,Clarinete,Jupiter,JU-695,S727644,Ébano,2024-05-21
+I00574,C0340,Saxofón,Conn,CO-944,S657077,Sintético,2003-08-24
+I00575,C0340,Saxofón,Jupiter,JU-410,S784466,,1991-04-06
+I00576,C0341,Clarinete,Leblanc,LE-652,S202343,Sintético,2018-07-02
+I00577,C0341,clarinete,Yamaha,YA-665,S948064,,2014-03-21
+I00578,C0341,Fagot,Fox,FO-312,S873050,Arce,2021-05-17
+I00579,C0341,Oboe,Howarth,HO-482,No disponible,Grenadilla,2019-09-16
+I00580,C0341,Clarinete,Jupiter,JU-372,S386951,Sintético,2023-07-21
+I00581,C0341,Flauta traversa,Pearl,,S530429,Ébano,2004-10-05
+I00582,C0341,Saxofón,Keilwerth,KE-325,S653485,Sintético,1997-03-26
+I00583,C0342,Saxofón,Jupiter,JU-658,S283912,Sintético,1997-05-25
+I00584,C0342,Oboe,Loree,LO-809,S270340,Ébano,1994-04-18
+I00585,C0342,Flauta traversa,Gemeinhardt,GE-874,S572207,Ébano,1994-10-15
+I00586,C0342,Saxofón,Yamaha,YA-144,S744966,Sintético,2015-06-01
+I00587,C0342,Clarinete,Buffet Crampon,BU-248,S497380,Sintético,
+I00588,C0342,Clarinete,Leblanc,LE-547,No disponible,Grenadilla,
+I00589,C0342,Clarinete,Yamaha,YA-490,S780085,Sintético,2019-06-09
+I00590,C0342,Flauta traversa,Jupiter,,S322652,Sintético,2015-02-27
+I00591,C0342,Clarinete,Selmer,SE-431,S468358,Grenadilla,
+I00592,C0343,Saxofón,Keilwerth,KE-776,S903294,Sintético,2016-05-04
+I00593,C0343,Saxofón,Jupiter,JU-542,S792123,Sintético,
+I00594,C0343,Saxofón,Conn,CO-910,S768364,Arce,
+I00595,C0343,Oboe,Loree,LO-396,S580131,Grenadilla,2009-11-04
+I00596,C0344,Clarinete,Leblanc,,S974577,Ébano,2008-01-15
+I00597,C0344,Saxofón,Conn,CO-977,S238384,Sintético,2022-08-13
+I00598,C0344,Flauta traversa,Gemeinhardt,GE-485,No disponible,Grenadilla,2013-06-25
+I00599,C0344,Clarinete,Buffet Crampon,BU-734,S841754,Grenadilla,2016-06-13
+I00600,C0344,clarinete,Selmer,SE-291,S169201,Grenadilla,2005-06-16
+I00601,C0344,Saxofón,Conn,CO-719,S852716,Arce,2016-10-09
+I00602,C0345,Clarinete,Buffet Crampon,BU-696,S358890,Ébano,2021-08-23
+I00603,C0345,Saxofón,Keilwerth,KE-579,S893427,Sintético,1994-12-23
+I00604,C0345,Flauta traversa,Yamaha,,No disponible,Ébano,1994-06-01
+I00605,C0345,Clarinete,Selmer,SE-761,S955103,Sintético,2016-06-05
+I00606,C0345,Clarinete,Leblanc,LE-501,No disponible,Grenadilla,
+I00607,C0345,Saxofón,Keilwerth,KE-918,S510899,Arce,
+I00608,C0345,Oboe,Howarth,HO-845,S534706,Grenadilla,2014-10-06
+I00609,C0346,Otro,Fox,FO-701,S718961,Grenadilla,2002-06-02
+I00610,C0346,Clarinete,Leblanc,LE-844,S418662,Grenadilla,2018-10-16
+I00611,C0346,Clarinete,Buffet Crampon,BU-948,S209336,Grenadilla,2008-06-30
+I00612,C0346,Saxofón,Keilwerth,KE-346,No disponible,Sintético,1999-05-04
+I00613,C0346,Flauta traversa,Gemeinhardt,,S793155,Grenadilla,2005-04-03
+I00614,C0346,Clarinete,Selmer,,S201486,Grenadilla,1999-10-10
+I00615,C0346,Clarinete,Jupiter,JU-473,No disponible,Sintético,2014-04-24
+I00616,C0346,Flauta traversa,Gemeinhardt,GE-209,S860342,Grenadilla,1998-07-05
+I00617,C0346,Saxofón,Selmer,SE-616,S590154,Sintético,
+I00618,C0346,Flauta traversa,Yamaha,YA-940,S586967,Sintético,2023-09-27
+I00619,C0347,Fagote,Fox,FO-257,S575599,Arce,
+I00620,C0347,Flauta traversa,Jupiter,JU-678,S680468,Sintético,2000-09-20
+I00621,C0347,Clarinete,Leblanc,,S278081,Sintético,1996-06-01
+I00622,C0347,Clarinete,Leblan,LE-156,S519868,Grenadilla,1999-05-28
+I00623,C0347,oboe,Yamaha,YA-923,S588036,Ébano,1991-06-29
+I00624,C0347,Clarinete,Jupiter,JU-737,S279067,Grenadilla,2012-06-06
+I00625,C0347,Saxofón,Keilwerth,KE-265,S463011,Arce,2004-07-14
+I00626,C0347,Saxofón,Jupiter,JU-687,S290754,Sintético,2013-10-03
+I00627,C0348,Clarinete,Jupiter,JU-990,S242184,Sintético,2010-06-06
+I00628,C0348,Saxofón,Jupiter,JU-400,S598611,Sintético,1991-09-14
+I00629,C0348,Clarinete,Yamaha,YA-991,S829404,Sintético,
+I00630,C0348,Flauta traversa,Pearl,PE-481,S867794,Grenadilla,1991-05-29
+I00631,C0348,Otro,Fox,FO-344,No disponible,Grenadilla,2021-12-22
+I00632,C0349,Clarinete,Buffet Crampon,BU-564,S898115,Ébano,1990-07-15
+I00633,C0349,Saxofón,Conn,CO-209,S555345,Sintético,
+I00634,C0349,Clarinete Sib,Buffet Crampo,BU-653,S972521,Sintético,1997-04-03
+I00635,C0349,Clarinete,Yamaha,YA-177,S139862,Sintético,2013-09-20
+I00636,C0349,Saxofón,Conn,CO-193,S158293,Sintético,1999-07-07
+I00637,C0349,Clarinete,Leblanc,LE-186,S930590,Grenadilla,2012-09-03
+I00638,C0349,Clarinete,Selmer,,S528168,Grenadilla,1991-03-07
+I00639,C0349,Clarinete,Buffet Crampon,BU-633,S974799,Sintético,1997-02-17
+I00640,C0349,Flauta traversa,Jupiter,JU-785,No disponible,Ébano,
+I00641,C0350,Clarinete,Jupite,JU-541,S308286,Grenadilla,2017-02-01
+I00642,C0350,Saxofón,Yamaha,YA-964,S724629,Sintético,1991-09-29
+I00643,C0350,Clarinete,Leblanc,LE-479,S371047,Grenadilla,2016-09-06
+I00644,C0350,Flauta traversa,Jupiter,,S660470,Grenadilla,1997-03-06
+I00645,C0350,flauta,Pearl,PE-669,S370407,Sintético,2013-02-17
+I00646,C0350,Flauta traversa,,JU-278,S704911,Ébano,
+I00647,C0350,Clarinete,Jupiter,JU-922,S527751,Ébano,2007-04-28
+I00648,C0351,Clarinete,Leblanc,,S130544,Grenadilla,1994-03-11
+I00649,C0351,Otro,Armstrong,AR-369,S133861,Grenadilla,
+I00650,C0351,Flauta traversa,Pearl,PE-746,S705202,Ébano,
+I00651,C0351,Otro,Fox,FO-656,No disponible,Grenadilla,2014-08-21
+I00652,C0351,Saxofón,Keilwerth,KE-214,S225899,Arce,2006-11-01
+I00653,C0351,Saxofón,Selmer,SE-750,S985583,Sintético,2018-04-01
+I00654,C0351,Flauta traversa,Jupiter,JU-569,S593768,Ébano,1998-02-12
+I00655,C0351,Flauta traversa,Gemeinhardt,GE-765,S853383,Sintético,1994-06-20
+I00656,C0352,Fagot,Yamaha,,S186259,Arce,1991-07-30
+I00657,C0352,saxo,,CO-940,S755743,Sintético,
+I00658,C0352,Saxofon,Keilwerth,KE-199,S591502,Sintético,2023-02-08
+I00659,C0352,Saxofón,Yamaha,YA-336,S347189,Arce,
+I00660,C0352,Clarinete,Leblanc,LE-189,No disponible,Grenadilla,2023-12-07
+I00661,C0352,Saxofón,Conn,,S737873,Sintético,1996-12-01
+I00662,C0352,Clarinete,Yamaha,YA-740,S285113,Sintético,
+I00663,C0353,Oboe,Loree,LO-144,S455212,Ébano,2008-05-30
+I00664,C0353,Flauta traversa,Jupiter,JU-118,S767338,Sintético,2004-08-07
+I00665,C0353,saxo,Jupiter,JU-997,S958244,Sintético,
+I00666,C0353,clarinete,Jupiter,JU-521,S702534,Ébano,1995-09-21
+I00667,C0353,Clarinete,Leblanc,,S262451,Grenadilla,1994-03-31
+I00668,C0354,Flauta Traversa,Jupiter,JU-420,S340839,Sintético,
+I00669,C0354,Flauta traversa,Yamaha,YA-788,S639525,Ébano,2014-05-01
+I00670,C0354,Otro,Armstrong,AR-411,S702144,Grenadilla,2019-11-06
+I00671,C0354,flauta trav.,Yamaha,YA-153,S814633,Ébano,
+I00672,C0354,Clarinete,Jupiter,JU-429,S818942,Grenadilla,2000-09-22
+I00673,C0355,Clarinete,Selmer,SE-558,S947830,Grenadilla,2009-12-17
+I00674,C0355,Flauta traversa,Pearl,PE-502,S580940,Grenadilla,1994-01-19
+I00675,C0355,Saxofón,Keilwerth,KE-939,S105869,Sintético,2003-03-21
+I00676,C0355,Flauta traversa,Pearl,PE-208,S636621,Ébano,2000-01-01
+I00677,C0355,Saxofón,Jupiter,JU-568,S730317,Sintético,1999-04-29
+I00678,C0355,Clarinete,Leblanc,LE-925,S472448,Sintético,
+I00679,C0355,Clarinete,Leblanc,LE-228,S623132,Sintético,
+I00680,C0355,Saxofón,Jupiter,JU-364,S418817,Sintético,1990-09-09
+I00681,C0355,Flauta traversa,Jupiter,JU-443,S108077,Grenadilla,2009-09-08
+I00682,C0356,Flauta traversa,Jupiter,JU-395,S703286,Grenadilla,2013-01-27
+I00683,C0356,flauta,Armstrong,AR-465,S646161,Sintético,
+I00684,C0356,Clarinete,Jupiter,JU-966,S709859,,2023-08-09
+I00685,C0356,Clarinete,Yamaha,YA-140,S128085,Grenadilla,1993-03-04
+I00686,C0356,Fagot,Fox,FO-151,S647459,Arce,
+I00687,C0356,Clarinete,Buffet Crampon,BU-611,S439435,Sintético,2000-05-19
+I00688,C0357,Oboe,FOX,FO-457,No disponible,Ébano,1996-03-10
+I00689,C0357,Flauta traversa,Yamaha,YA-646,S851730,Ébano,2019-04-24
+I00690,C0357,Otro,Yamaha,YA-778,S933734,Sintético,1994-04-30
+I00691,C0357,Otro,Fox,FO-745,S155518,Grenadilla,
+I00692,C0357,Otro,Armstrong,AR-503,S761411,Sintético,2018-08-10
+I00693,C0357,flauta,Gemeinhardt,GE-725,S908864,Grenadilla,2011-01-24
+I00694,C0358,Flauta traversa,Yamaha,YA-634,No disponible,Sintético,
+I00695,C0358,Flauta traversa,Pearl,PE-281,S854287,Grenadilla,
+I00696,C0358,Flauta traversa,Gemeinhardt,GE-398,S677015,Ébano,
+I00697,C0358,Clarinete,Selmer,SE-118,S199077,Grenadilla,1999-08-02
+I00698,C0358,Clarinete,Buffet Crampon,BU-112,S378349,,2013-07-01
+I00699,C0359,Clarinete,Yamah,YA-410,S850907,Sintético,2024-02-22
+I00700,C0359,Saxofon,Keilwerth,KE-776,S988998,Arce,2020-10-05
+I00701,C0359,Clarinete,Buffet Crampon,BU-230,S971835,Grenadilla,2008-05-09
+I00702,C0359,Flauta traversa,Armstrong,AR-589,S339486,Ébano,2009-04-20
+I00703,C0359,Clarinete,Leblanc,LE-554,S661532,Grenadilla,2019-05-25
+I00704,C0359,Clarinete,Selmer,SE-547,No disponible,Ébano,2006-01-10
+I00705,C0360,Saxofón,Keilwerth,KE-710,S372869,Sintético,
+I00706,C0360,Oboe,Fox,FO-570,S173524,Grenadilla,1997-09-27
+I00707,C0360,Flauta traversa,Armstrong,AR-721,S631542,Ébano,2015-08-20
+I00708,C0360,Flauta traversa,,AR-775,No disponible,Sintético,
+I00709,C0360,Saxofón,Conn,CO-684,S502901,Sintético,2023-04-13
+I00710,C0360,Clarinet,Buffet Crampon,BU-576,S112172,Sintético,2018-01-19
+I00711,C0361,Flauta traversa,Jupiter,JU-926,S595770,Ébano,2002-10-04
+I00712,C0361,Clarinete,Jupiter,JU-761,No disponible,Grenadilla,2008-09-21
+I00713,C0361,Flauta traversa,Armstrong,AR-682,S665967,Ébano,2004-06-22
+I00714,C0361,Oboe,Howarth,HO-248,S404482,Grenadilla,2009-03-20
+I00715,C0361,Saxofón,Conn,CO-440,S672173,Arce,1996-09-04
+I00716,C0361,Corno inglés,Fox,FO-237,S672504,Sintético,2016-09-17
+I00717,C0362,Saxofón,Yamaha,YA-669,S418310,Sintético,
+I00718,C0362,Clarinete,Buffet Crampon,BU-896,S630602,Sintético,1990-04-10
+I00719,C0362,Saxofón,,KE-540,S939726,Sintético,2005-10-03
+I00720,C0362,Flauta traversa,Jupiter,JU-868,S467934,Ébano,1995-06-27
+I00721,C0362,Clarinete,Leblanc,LE-919,S510436,Grenadilla,2013-10-20
+I00722,C0362,Clarinete,Jupiter,JU-870,S204823,Grenadilla,
+I00723,C0363,Flauta traversa,Yamaha,YA-202,S673590,Sintético,2017-03-06
+I00724,C0363,Flauta traversa,Jupiter,JU-727,S704425,Grenadilla,2002-12-07
+I00725,C0363,Oboe,Loree,LO-576,S603920,Ébano,
+I00726,C0363,Sax,Keilwerth,KE-416,S140881,Sintético,1991-02-02
+I00727,C0364,Clarinete,Jupiter,JU-325,S868616,Grenadilla,1999-02-22
+I00728,C0364,Clarinete,Buffet Crampon,BU-514,S718742,Sintético,
+I00729,C0364,Clarinete,Jupiter,JU-378,S891194,Sintético,2003-11-29
+I00730,C0364,Saxofón,Selmer,SE-891,S482168,Arce,1991-05-30
+I00731,C0364,Oboe,Howarth,HO-544,S626993,Ébano,
+I00732,C0364,Clarinete,Selmer,SE-822,S421433,Sintético,2027-02-15
+I00733,C0364,Flauta traversa,Yamaha,YA-318,No disponible,Sintético,1999-01-06
+I00734,C0364,Flauta traversa,Pearl,PE-239,S230979,Sintético,2019-09-21
+I00735,C0364,Clarinete,,SE-309,S761703,Grenadilla,2023-05-31
+I00736,C0364,Clarinete,Leblanc,LE-427,S888213,Grenadilla,2014-07-27
+I00737,C0364,Clarinete,Leblanc,LE-471,S705994,Sintético,2015-10-01
+I00738,C0365,Clarinete,,LE-396,S893526,Sintético,2020-11-04
+I00739,C0365,Clarinete,Jupiter,JU-684,S308130,Sintético,2018-02-23
+I00740,C0365,Flauta traversa,Yamaha,YA-737,S173184,Ébano,
+I00741,C0365,Clarinete,Jupiter,JU-427,S358943,Sintético,2020-08-12
+I00742,C0365,Saxofón,Keilwerth,,S111374,Sintético,2001-04-28
+I00743,C0365,Clarinete,Jupiter,JU-639,S795448,,1993-03-10
+I00744,C0365,Clarinete,Leblanc,LE-131,S202639,Sintético,2000-11-20
+I00745,C0365,Saxofón,Conn,CO-396,S315823,Sintético,1990-08-13
+I00746,C0365,Flauta traversa,Gemeinhardt,GE-546,S251077,Sintético,1991-04-25
+I00747,C0366,Otro,Yamaha,YA-461,S679001,,2005-06-14
+I00748,C0366,Oboe,Howarth,HO-517,S215054,Grenadilla,2027-02-15
+I00749,C0366,Clarinete,Buffet Crampon,BU-523,No disponible,Sintético,1993-02-11
+I00750,C0366,Otro,Yamaha,YA-867,S376026,Sintético,2005-03-01
+I00751,C0366,Flauta Traversa,Yamaha,YA-910,S517986,Grenadilla,2004-05-30
+I00752,C0366,Clarinete,Yamaha,,S794295,Grenadilla,
+I00753,C0366,Otro,Armstron,AR-909,S228528,Sintético,2005-12-02
+I00754,C0367,Clarinete,Jupiter,JU-753,S128644,Sintético,2003-09-18
+I00755,C0367,Clarinete,Yamaha,YA-918,S827091,Sintético,
+I00756,C0367,Clarinete,Jupiter,JU-536,S456447,Grenadilla,
+I00757,C0367,Flauta traversa,Armstrong,AR-848,S969362,Ébano,2023-12-28
+I00758,C0367,Clarinete,Selmer,SE-413,S959136,Grenadilla,1992-03-28
+I00759,C0367,Flauta traversa,Yamaha,,S680655,,2012-03-20
+I00760,C0367,Clarinete,Leblanc,LE-811,S841560,Sintético,
+I00761,C0368,Flauta traversa,Pearl,PE-744,S432224,Grenadilla,1991-02-04
+I00762,C0368,Clarinete,Selmer,SE-875,S862504,Sintético,1991-08-23
+I00763,C0368,Clarinete,Jupiter,JU-755,S184575,Grenadilla,
+I00764,C0368,Clarinete,Yamaha,YA-863,S481361,Ébano,2023-01-27
+I00765,C0368,Oboe,Loree,LO-398,S118550,Grenadilla,2002-07-18
+I00766,C0368,Clarinete,Buffet Crampon,BU-689,S746993,Grenadilla,
+I00767,C0368,Flauta traversa,Armstrong,AR-429,S132931,Grenadilla,2006-11-08
+I00768,C0369,Flauta traversa,Pearl,PE-870,S974821,Ébano,2000-10-16
+I00769,C0369,Flauta traversa,Gemeinhardt,GE-487,S854316,Sintético,2002-01-01
+I00770,C0369,Flauta traversa,Armstrong,AR-455,No disponible,Grenadilla,2001-03-20
+I00771,C0369,Saxofón,Yamaha,YA-414,S892015,,
+I00772,C0369,flauta,Pearl,PE-723,S220853,Grenadilla,2020-11-14
+I00773,C0369,Flauta Traversa,Armstron,AR-338,S431348,Grenadilla,2015-06-08
+I00774,C0369,Clarinete,Yamaha,,S804518,Grenadilla,2001-02-04
+I00775,C0369,Flauta Traversa,Jupiter,JU-207,S176081,Ébano,2024-04-16
+I00776,C0370,Flauta traversa,Yamaha,YA-737,S961499,Grenadilla,1990-10-09
+I00777,C0370,Saxofón,Conn,CO-766,S729398,Sintético,2019-03-29
+I00778,C0370,Flauta traversa,,GE-942,S671175,Grenadilla,2023-02-19
+I00779,C0370,Flauta traversa,Yamaha,YA-385,S320833,,2012-09-14
+I00780,C0370,Saxofón,,YA-858,No disponible,Sintético,2004-12-27
+I00781,C0370,Saxofón,Yamaha,YA-611,S527400,Sintético,1991-03-13
+I00782,C0370,Clarinete,Buffet Crampon,BU-592,No disponible,Grenadilla,2001-05-18
+I00783,C0370,Clarinete,Selmer,,S758501,Grenadilla,2000-05-12
+I00784,C0370,Flauta traversa,Armstrong,AR-441,S284729,Grenadilla,
+I00785,C0370,Oboe,,LO-120,No disponible,Grenadilla,1992-07-31
+I00786,C0371,Oboe,Howarth,HO-479,S985708,Ébano,1993-05-11
+I00787,C0371,Flauta traversa,Gemeinhardt,GE-275,S893870,Ébano,1995-06-23
+I00788,C0371,Saxofón,Jupiter,JU-209,S485822,Sintético,2015-12-07
+I00789,C0371,Saxofón,Keilwerth,KE-686,S401072,Arce,2009-04-02
+I00790,C0371,Clarinete,Yamaha,YA-988,S723398,Grenadilla,2000-03-05
+I00791,C0371,Saxofón,Jupiter,JU-168,S871383,Sintético,1999-04-29
+I00792,C0372,Oboe,Loree,,S659433,Grenadilla,
+I00793,C0372,Clarinete,Jupiter,JU-712,S476751,Sintético,1996-12-14
+I00794,C0372,Saxofón,Selmer,SE-597,S462739,Arce,1991-03-01
+I00795,C0372,Flauta traversa,Gemeinhardt,GE-162,S442586,Sintético,1990-02-26
+I00796,C0373,Flauta Traversa,Armstrong,AR-121,S796387,,1990-05-29
+I00797,C0373,Flauta traversa,Pearl,PE-793,S448757,Ébano,2000-01-13
+I00798,C0373,Otro,Yamaha,YA-440,S507919,Sintético,1993-04-24
+I00799,C0373,Oboe,Fox,FO-253,No disponible,Grenadilla,1990-11-03
+I00800,C0373,Saxofón,Conn,CO-639,S156966,Sintético,
+I00801,C0373,Clarinet,Yamaha,YA-301,No disponible,Grenadilla,2021-07-23
+I00802,C0373,Otro,Yamaha,YA-275,No disponible,Grenadilla,2003-05-24
+I00803,C0374,Flauta traversa,Armstrong,AR-548,S105928,Ébano,2002-07-18
+I00804,C0374,Clarinete,Yamaha,YA-427,S494091,Sintético,
+I00805,C0374,Saxofón,Keilwerth,KE-987,No disponible,Arce,2010-01-26
+I00806,C0374,Flauta traversa,Jupiter,JU-496,S406649,Ébano,2018-11-01
+I00807,C0374,Flauta traversa,Gemeinhardt,GE-484,S254088,Grenadilla,2003-12-29
+I00808,C0374,Clarinete,Selmer,SE-389,S579711,Grenadilla,2022-04-13
+I00809,C0374,Clarinet,Yamaha,YA-387,S867520,Sintético,
+I00810,C0375,Clarinete,Leblanc,LE-857,No disponible,Grenadilla,2018-11-14
+I00811,C0375,Oboe,Fox,FO-868,S693175,Ébano,
+I00812,C0375,Flauta traversa,Armstrong,AR-247,S874213,Sintético,2015-09-14
+I00813,C0375,Saxofón,Conn,CO-795,S699737,Sintético,2018-12-31
+I00814,C0375,Saxofón,Conn,CO-581,S365211,Sintético,1998-08-01
+I00815,C0375,Flauta traversa,Yamah,YA-394,S587335,Ébano,1991-12-25
+I00816,C0375,Oboe,Fox,FO-392,S356082,,1993-04-02
+I00817,C0375,Flauta traversa,Yamah,YA-858,No disponible,Grenadilla,2013-01-13
+I00818,C0376,Clarinete,Jupiter,JU-969,S200509,Grenadilla,
+I00819,C0376,Saxofón,Keilwerth,KE-310,S864779,Sintético,1996-09-03
+I00820,C0376,Saxofón,Yamah,YA-479,S532444,Sintético,2017-04-28
+I00821,C0376,Oboe,Fox,FO-714,S251277,Ébano,2023-12-07
+I00822,C0376,Flauta traversa,Gemeinhardt,GE-731,S283200,Sintético,2011-05-24
+I00823,C0376,Flauta traversa,Jupiter,JU-545,S378291,Ébano,1998-09-24
+I00824,C0376,Clarinete,Yamaha,YA-655,S377065,Grenadilla,2016-03-17
+I00825,C0376,Clarinete,Jupiter,JU-964,S630990,Grenadilla,
+I00826,C0376,Flauta traversa,Pearl,PE-163,S630191,Sintético,
+I00827,C0376,Flauta traversa,Pearl,PE-255,S336735,Ébano,1993-03-23
+I00828,C0377,Saxofón,Keilwerth,KE-392,S435966,Sintético,2011-04-02
+I00829,C0377,Flauta traversa,Pearl,PE-679,S236853,Ébano,2027-08-15
+I00830,C0377,Flauta traversa,Gemeinhardt,GE-375,S337823,Sintético,1993-06-11
+I00831,C0377,Flauta traversa,Jupiter,JU-452,S145706,,1997-07-30
+I00832,C0377,Clarinete,Leblanc,LE-870,S700724,Grenadilla,2016-04-12
+I00833,C0377,Clarinete,Buffet Crampon,BU-344,S973472,Sintético,2009-05-30
+I00834,C0377,Saxofón,Conn,CO-784,S280819,,2014-07-09
+I00835,C0378,Fagot,Yamaha,YA-965,S664617,Arce,1996-07-23
+I00836,C0378,Oboe,Howarth,HO-382,No disponible,Grenadilla,2000-12-28
+I00837,C0378,Clarinete,,SE-162,S300061,Grenadilla,
+I00838,C0378,Saxofón,Conn,CO-540,S795819,Sintético,2008-05-29
+I00839,C0378,Saxofón,Jupiter,JU-318,S968218,Arce,
+I00840,C0378,Clarinete,Buffet Crampon,BU-929,No disponible,Grenadilla,1995-12-16
+I00841,C0379,Fagot,Yamaha,YA-394,No disponible,Arce,1998-11-15
+I00842,C0379,Clarinete,Leblanc,LE-744,S589703,Grenadilla,
+I00843,C0379,Flauta traversa,Yamaha,YA-164,No disponible,,
+I00844,C0379,Saxofón,Conn,CO-117,S142715,Sintético,1991-05-15
+I00845,C0379,Clarinete,Buffet Crampon,BU-852,No disponible,Sintético,1995-03-14
+I00846,C0379,Flauta traversa,Yamaha,YA-250,S791820,Ébano,1997-05-28
+I00847,C0379,Saxofón,Keilwerth,KE-143,S385000,,2005-10-24
+I00848,C0380,Clarinete,Selmer,SE-161,S613514,Grenadilla,1990-12-29
+I00849,C0380,Clarinete,Jupiter,JU-648,S380146,Ébano,2003-04-23
+I00850,C0380,Saxofón,Jupiter,JU-513,S120665,Arce,2000-02-29
+I00851,C0380,Flauta traversa,Gemeinhardt,GE-102,S140448,Grenadilla,2013-05-14
+I00852,C0380,Flauta traversa,Yamaha,YA-361,S557679,Ébano,2002-10-26
+I00853,C0380,Clarinete Sib,Jupiter,JU-782,S683178,Sintético,2014-07-06
+I00854,C0381,Flauta traversa,Pearl,PE-644,S730370,Grenadilla,2007-09-29
+I00855,C0381,Oboe,Loree,LO-757,S983627,Grenadilla,1995-09-04
+I00856,C0381,Oboe,Yamaha,YA-354,S249847,Ébano,
+I00857,C0381,Saxofón,Conn,CO-678,No disponible,Sintético,1995-09-22
+I00858,C0381,Clarinete,Leblanc,,S783240,,1996-06-01
+I00859,C0381,Otro,Armstrong,,No disponible,Sintético,2019-09-10
+I00860,C0381,flauta,Jupiter,JU-280,S961804,Ébano,2005-10-21
+I00861,C0381,Oboe,Howarth,HO-948,S519233,Grenadilla,1993-11-19
+I00862,C0381,Flauta traversa,Armstrong,,S907041,Grenadilla,2010-04-29
+I00863,C0382,Flauta traversa,Armstrong,AR-429,S710705,Sintético,
+I00864,C0382,Clarinete,Yamaha,YA-579,S258076,Sintético,
+I00865,C0382,Flauta Traversa,Armstrong,AR-805,S546141,Grenadilla,1991-03-30
+I00866,C0382,Oboe,Fox,FO-444,S496623,Grenadilla,2020-08-18
+I00867,C0382,Clarinete,Buffet Crampon,BU-424,S803579,Sintético,2004-02-28
+I00868,C0382,Fagot,Heckel,HE-450,S721503,Arce,1998-07-17
+I00869,C0382,Oboe,Fox,FO-180,S370195,Grenadilla,1998-01-09
+I00870,C0382,Oboe,,FO-828,S490397,Ébano,2017-12-24
+I00871,C0383,Otro,Fox,FO-922,S409548,Grenadilla,2020-07-15
+I00872,C0383,Fagote,Yamaha,YA-592,S655145,Arce,1992-05-31
+I00873,C0383,Oboe,Yamaha,YA-656,S281313,Ébano,1999-04-10
+I00874,C0383,Otro,Armstrong,AR-237,S581955,Sintético,
+I00875,C0383,Fagote,Schreiber,SC-848,S202566,Arce,2020-01-09
+I00876,C0383,Saxofón,,KE-564,S527625,Sintético,2019-04-08
+I00877,C0383,Oboe,,YA-125,S485094,Grenadilla,2022-07-27
+I00878,C0384,Clarinete,Selmer,SE-264,S458084,Sintético,1995-06-05
+I00879,C0384,Oboe,Yamaha,YA-850,S119934,,
+I00880,C0384,Flauta traversa,Pearl,PE-370,No disponible,Grenadilla,2017-01-06
+I00881,C0384,fagot,Schreiber,SC-261,S450765,Arce,2020-12-05
+I00882,C0384,Flauta traversa,Yamaha,YA-615,S323290,Ébano,2008-10-02
+I00883,C0384,Otro,Fox,FO-345,No disponible,Sintético,2022-10-12
+I00884,C0384,Flauta traversa,Yamaha,YA-646,S442896,Ébano,2009-10-18
+I00885,C0384,Flauta traversa,Pearl,PE-618,S797911,Sintético,2011-02-11
+I00886,C0384,Clarinete,Leblanc,LE-445,S385212,Ébano,2011-08-23
+I00887,C0385,Clarinete,Yamaha,YA-669,S873157,Sintético,1995-12-26
+I00888,C0385,Otro,Armstrong,AR-459,No disponible,Grenadilla,1992-01-18
+I00889,C0385,Clarinete,Yamaha,YA-445,S261849,Ébano,2020-05-29
+I00890,C0385,Clarinet,Leblanc,LE-276,S114400,Sintético,2014-04-07
+I00891,C0385,Saxofon,Selme,SE-252,S657861,Sintético,2010-05-02
+I00892,C0385,Saxofón,Keilwerth,KE-863,S329624,Sintético,2016-02-12
+I00893,C0385,Clarinete,Yamaha,YA-209,S616335,Grenadilla,2004-10-09
+I00894,C0385,Fagot,Heckel,HE-125,S813117,Arce,2014-03-27
+I00895,C0385,Oboe,Yamaha,YA-596,S835512,Grenadilla,1996-06-01
+I00896,C0385,Otro,Yamaha,YA-146,S840728,Sintético,1996-07-23
+I00897,C0385,Fagot,Yamaha,,S902708,Arce,2015-11-08
+I00898,C0386,Fagot,Heckel,HE-574,S792326,Arce,1999-05-19
+I00899,C0386,Oboe,Fox,FO-900,S218184,Ébano,2017-04-24
+I00900,C0386,Oboe,Fox,FO-621,S303599,Grenadilla,1995-07-12
+I00901,C0386,Saxofón,Selmer,SE-993,S791460,Arce,2019-08-29
+I00902,C0386,Oboe,Fox,FO-641,S290982,Ébano,
+I00903,C0386,Flauta traversa,Yamaha,YA-694,S489481,Sintético,
+I00904,C0386,Oboe,Loree,,S276132,Ébano,1992-08-19
+I00905,C0386,Oboe,LOREE,LO-278,S212293,Grenadilla,2005-07-28
+I00906,C0386,Fagot,Fox,FO-769,S405705,Arce,2020-08-29
+I00907,C0387,Flauta traversa,Armstrong,AR-513,S895616,Grenadilla,
+I00908,C0387,Oboe,Howarth,HO-240,No disponible,Grenadilla,2015-01-31
+I00909,C0387,Fagot,Fox,FO-412,S105829,Arce,1996-06-22
+I00910,C0387,saxo,Selmer,SE-202,S157978,Sintético,2019-03-20
+I00911,C0387,Clarinete,Selmer,SE-974,S771612,Grenadilla,2009-10-06
+I00912,C0387,Oboe,Yamaha,YA-300,S808029,Grenadilla,
+I00913,C0387,Clarinete,Yamaha,YA-857,No disponible,Grenadilla,1997-08-08
+I00914,C0387,Oboe,Fox,FO-458,S282534,Grenadilla,1990-01-07
+I00915,C0387,Otro,Yamaha,,S146229,Sintético,1997-02-11
+I00916,C0387,Flauta traversa,Yamaha,YA-464,S142853,Ébano,1990-01-29
+I00917,C0388,Clarinete,Jupiter,JU-265,S720570,Sintético,1995-01-04
+I00918,C0388,Oboe,FOX,FO-512,No disponible,,2020-06-12
+I00919,C0388,Fagot,Fox,FO-146,No disponible,Arce,2002-03-15
+I00920,C0388,Clarinete,Jupiter,JU-226,S809021,Sintético,2008-12-25
+I00921,C0388,Otro,Armstrong,AR-381,S947173,Grenadilla,2005-01-10
+I00922,C0388,Fagot,Heckel,HE-421,No disponible,Arce,1996-12-27
+I00923,C0388,flauta,Armstrong,,S617230,,2015-05-23
+I00924,C0388,Flauta traversa,Jupiter,JU-528,S464849,Grenadilla,2020-03-15
+I00925,C0388,Fagot,Heckel,HE-193,S547793,Arce,2019-08-22
+I00926,C0388,Clarinete,Selmer,SE-607,S765337,Grenadilla,2012-09-13
+I00927,C0388,Oboe,Loree,LO-514,S606387,Ébano,
+I00928,C0389,Clarinete,Selmer,SE-508,S743570,Grenadilla,
+I00929,C0389,Clarinete,Buffet Crampon,BU-376,S844629,Sintético,2000-10-15
+I00930,C0389,Otro,Fox,FO-936,S508406,Sintético,2019-11-10
+I00931,C0389,Saxofón,Conn,CO-242,S461151,Sintético,
+I00932,C0389,Oboe,Fox,FO-349,S464356,Ébano,1994-09-23
+I00933,C0389,Sax,Jupiter,JU-719,S570973,Sintético,2020-12-24
+I00934,C0389,Flauta traversa,Jupite,JU-922,S624074,Grenadilla,2009-06-24
+I00935,C0389,Clarinet,Yamaha,YA-636,S804634,Sintético,
+I00936,C0389,Flauta traversa,Pearl,,S883398,Ébano,
+I00937,C0389,Fagot,Schreibe,SC-510,No disponible,Arce,2008-03-30
+I00938,C0390,Flauta traversa,Armstrong,AR-889,S586584,Ébano,2012-05-09
+I00939,C0390,Otro,Fox,FO-391,S973687,Sintético,2021-07-09
+I00940,C0390,Clarinete,Yamaha,,S201884,Sintético,1995-01-29
+I00941,C0390,Fagot,Fox,FO-812,No disponible,Arce,1992-04-13
+I00942,C0390,Fagot,Yamaha,,S743979,Arce,
+I00943,C0390,Oboe,LOREE,LO-769,S366483,Grenadilla,2006-12-09
+I00944,C0390,Saxofón,Conn,CO-741,S964445,Sintético,1990-12-17
+I00945,C0390,Flauta traversa,Armstrong,AR-563,No disponible,Grenadilla,2000-12-31
+I00946,C0390,Flauta traversa,,AR-746,S943558,,2006-09-12
+I00947,C0390,piccolo,Armstrong,AR-590,S623260,Sintético,1996-03-11
+I00948,C0391,Oboe,Loree,LO-176,S415310,,2010-05-25
+I00949,C0391,Clarinete,Yamaha,YA-798,S478073,Grenadilla,2011-03-14
+I00950,C0391,Clarinete,Buffet Crampon,BU-770,S253719,Grenadilla,2018-02-28
+I00951,C0391,Clarinete,Selmer,SE-806,S902079,Sintético,1997-10-21
+I00952,C0391,flauta trav.,Yamah,YA-107,S987885,Ébano,2021-05-20
+I00953,C0391,Clarinete,Leblanc,LE-112,No disponible,Sintético,2015-02-11
+I00954,C0391,Saxofón,Keilwerth,KE-528,S838930,Sintético,2005-05-29
+I00955,C0391,Flauta traversa,Pearl,PE-715,S311107,Sintético,2004-09-02
+I00956,C0391,Oboe,Loree,LO-343,S144642,Ébano,2019-03-23
+I00957,C0391,Flauta traversa,,JU-769,S245011,Grenadilla,2005-03-31
+I00958,C0391,Clarinete,Leblanc,LE-135,S565019,Ébano,1990-05-21
+I00959,C0391,Fagot,Heckel,HE-442,S895397,Arce,2009-09-13
+I00960,C0391,Clarinete,Selmer,SE-144,S341097,Ébano,2023-09-15
+I00961,C0392,Flauta traversa,Gemeinhardt,GE-365,S207862,,2005-10-24
+I00962,C0392,Saxofón,Jupiter,JU-112,S701029,Arce,2002-05-24
+I00963,C0392,Oboe,Loree,LO-715,S790829,Ébano,2015-07-09
+I00964,C0392,Oboe,Loree,LO-638,S475710,Grenadilla,2016-12-31
+I00965,C0392,Flauta traversa,Pearl,PE-612,S721997,Ébano,2004-10-03
+I00966,C0392,Clarinete,Buffet Crampon,BU-940,S877776,Grenadilla,1990-12-01
+I00967,C0392,Fagot,,YA-473,S973882,Arce,1995-07-12
+I00968,C0392,Clarinete,Jupiter,,S554276,Sintético,2013-02-24
+I00969,C0392,Flauta traversa,Pearl,PE-464,S720975,Sintético,2019-09-11
+I00970,C0392,Otro,Armstron,AR-585,S774736,Grenadilla,2008-10-21
+I00971,C0393,Oboe,Loree,LO-305,S729959,Grenadilla,2021-02-22
+I00972,C0393,Clarinete,Buffet Crampon,BU-232,No disponible,,2019-11-02
+I00973,C0393,Clarinete,Buffet Crampon,BU-233,S388623,Grenadilla,2023-11-17
+I00974,C0393,Flauta traversa,Jupiter,,S929635,Ébano,2008-04-22
+I00975,C0393,Saxofón,Yamaha,,S174936,Sintético,
+I00976,C0393,Oboe,Loree,LO-635,S703123,Ébano,2007-11-28
+I00977,C0393,Fagot,Yamaha,YA-757,S568080,Arce,2013-08-25
+I00978,C0393,Oboe,Yamaha,,S910110,Ébano,2015-12-21
+I00979,C0393,Fagot,Heckel,HE-543,S888140,Arce,2011-03-16
+I00980,C0393,Saxofón,Jupiter,JU-131,S492944,Sintético,2004-04-11
+I00981,C0393,Oboe,Loree,LO-150,No disponible,Grenadilla,1995-01-24
+I00982,C0394,Flauta traversa,,YA-310,S760778,Sintético,
+I00983,C0394,Fagot,Schreiber,SC-527,S783160,Arce,1997-09-20
+I00984,C0394,Fagote,Heckel,,S222005,Arce,1998-08-04
+I00985,C0394,Clarinete,Selmer,,S591971,Ébano,2000-01-15
+I00986,C0394,Fagot,Yamaha,YA-299,S515325,Arce,1999-03-27
+I00987,C0394,Clarinete,Jupiter,JU-835,S753705,Sintético,2024-04-07
+I00988,C0394,Clarinete,Buffet Crampon,BU-255,S674074,Grenadilla,2019-04-01
+I00989,C0394,Saxofón,Yamaha,YA-178,S968526,Arce,2013-12-11
+I00990,C0394,Clarinete,Jupiter,JU-169,S863099,Grenadilla,2019-09-17
+I00991,C0395,Saxofón,Jupiter,JU-578,No disponible,Sintético,2013-09-19
+I00992,C0395,Fagot,Schreiber,SC-579,S795644,Arce,
+I00993,C0395,Oboe,Loree,LO-419,No disponible,Grenadilla,
+I00994,C0395,Clarinete,Yamaha,YA-783,S411999,Sintético,2006-07-10
+I00995,C0395,Flauta traversa,Armstrong,,S277067,Ébano,2022-04-27
+I00996,C0395,Clarinete,Buffet Crampon,BU-767,S447356,Grenadilla,2023-10-27
+I00997,C0395,Flauta traversa,Armstrong,AR-167,S827619,Sintético,2001-11-08
+I00998,C0395,Flauta traversa,Jupiter,,S132952,Ébano,
+I00999,C0395,Flauta traversa,Yamaha,YA-210,S985306,Sintético,2008-06-27
+I01000,C0396,Fagot,Yamaha,YA-581,No disponible,Arce,2010-04-18
+I01001,C0396,Flauta traversa,Pearl,PE-230,S468730,Sintético,2002-02-13
+I01002,C0396,Clarinete,Selmer,SE-563,S768358,Grenadilla,2009-06-29
+I01003,C0396,Clarinete,Jupiter,JU-747,No disponible,Sintético,1999-09-12
+I01004,C0396,Flauta traversa,Yamaha,,S381910,Grenadilla,2016-09-16
+I01005,C0396,Oboe,Loree,LO-733,S742659,Ébano,
+I01006,C0396,Flauta traversa,Pearl,PE-584,S960425,Ébano,2023-12-25
+I01007,C0396,Flauta traversa,Jupiter,,S994568,Sintético,1996-01-21
+I01008,C0397,Sax,Conn,CO-802,S850081,Sintético,1993-10-09
+I01009,C0397,Clarinete,Yamaha,YA-170,S265284,Sintético,
+I01010,C0397,Clarinete,Leblanc,LE-137,S598105,Grenadilla,1998-06-30
+I01011,C0397,Flauta traversa,,,S449524,Grenadilla,1995-09-15
+I01012,C0397,Flauta traversa,Gemeinhardt,GE-204,S875449,Grenadilla,1999-01-11
+I01013,C0397,Corno inglés,Armstrong,,S553923,Grenadilla,1996-11-26
+I01014,C0397,Flauta traversa,Yamaha,YA-683,S242114,Sintético,2017-08-24
+I01015,C0397,Clarinete,Buffet Crampon,BU-393,No disponible,Grenadilla,2014-06-08
+I01016,C0397,Oboe,Fox,FO-967,S880757,Grenadilla,1998-01-20
+I01017,C0397,Clarinete,Leblanc,LE-881,S918923,Ébano,2008-06-16
+I01018,C0398,Otro,Yamaha,YA-943,S847585,,2005-01-25
+I01019,C0398,Saxofón,Conn,CO-852,S593073,Sintético,2013-03-18
+I01020,C0398,Saxofón,Conn,CO-619,S132576,Sintético,2002-05-16
+I01021,C0398,Saxofón,Selmer,SE-574,S903653,,1994-01-04
+I01022,C0398,Flauta traversa,Armstrong,AR-287,No disponible,Sintético,2005-05-20
+I01023,C0398,Otro,Armstrong,AR-357,S169511,Grenadilla,
+I01024,C0398,Saxofón,Yamaha,YA-134,S338689,Sintético,2003-09-07
+I01025,C0398,Flauta traversa,Armstrong,AR-940,S368088,Ébano,
+I01026,C0398,piccolo,Fox,FO-834,S603382,Grenadilla,2005-02-27
+I01027,C0398,Flauta traversa,Yamaha,YA-688,S392277,Grenadilla,2002-06-23
+I01028,C0399,Flauta traversa,Pearl,PE-701,S682145,Grenadilla,
+I01029,C0399,Otro,Yamaha,YA-767,S675355,Grenadilla,
+I01030,C0399,piccolo,Yamaha,YA-921,S548140,Grenadilla,1999-11-26
+I01031,C0399,piccolo,Armstrong,AR-572,S638581,Sintético,
+I01032,C0399,Saxofón,CONN,,S618709,Sintético,1990-07-09
+I01033,C0399,Flauta traversa,Pearl,PE-317,S332178,Grenadilla,
+I01034,C0399,Fagot,Yamaha,YA-400,S363199,,2014-01-09
+I01035,C0399,Clarinete,Yamaha,YA-203,S110934,Sintético,2003-06-17
+I01036,C0399,flauta trav.,Gemeinhardt,GE-519,No disponible,Sintético,2017-11-10
+I01037,C0399,Oboe,Loree,LO-253,S893682,Ébano,2020-12-14
+I01038,C0400,Clarinete,Leblanc,LE-781,S806478,Sintético,2004-03-03
+I01039,C0400,Fagot,Fox,FO-830,S978394,Arce,2024-06-14
+I01040,C0400,Otro,Fox,FO-509,S468857,Grenadilla,2003-04-19
+I01041,C0400,Oboe,Loree,LO-802,S410039,Ébano,2010-11-19
+I01042,C0400,Otro,Yamaha,YA-646,S587656,Grenadilla,2017-06-17
+I01043,C0400,Flauta traversa,Armstrong,AR-533,S374980,Sintético,2021-12-01
+I01044,C0400,fagot,Fox,,S649043,Arce,
+I01045,C0400,Otro,Fox,FO-598,S860381,Grenadilla,2023-02-04
+I01046,C0400,Clarinete,Selmer,,S520242,Sintético,1999-07-12
+I01047,C0400,Clarinete,Yamaha,YA-605,No disponible,Grenadilla,2007-06-05
+I01048,C0401,Clarinete,Yamaha,YA-719,S963101,Sintético,
+I01049,C0401,Clarinete,Jupiter,JU-629,S676076,Sintético,1998-10-13
+I01050,C0401,Otro,Armstrong,AR-188,S140824,Sintético,1998-06-02
+I01051,C0401,Otro,Fox,FO-579,S778316,Grenadilla,2006-02-14
+I01052,C0401,Clarinete,Jupiter,JU-879,S456612,Sintético,2020-03-21
+I01053,C0401,Otro,Armstrong,AR-866,S799149,Sintético,2002-07-13
+I01054,C0401,Saxofón,Conn,CO-914,S878067,Sintético,1993-08-12
+I01055,C0401,Flauta traversa,Yamah,YA-397,S464567,Ébano,1992-07-28
+I01056,C0401,Oboe,Fox,FO-495,S917732,Grenadilla,2007-08-27
+I01057,C0401,Clarinete,Selmer,SE-864,S703758,Grenadilla,2024-04-01
+I01058,C0401,Oboe,Yamah,YA-725,S517542,Ébano,
+I01059,C0401,Flauta traversa,Gemeinhardt,GE-219,S733277,Ébano,1994-06-01
+I01060,C0401,Flauta traversa,Armstrong,AR-607,S764031,Sintético,1990-11-08
+I01061,C0401,Flauta traversa,Yamaha,YA-170,S940358,Ébano,2003-08-25
+I01062,C0401,Oboe,Fox,FO-604,S478719,Grenadilla,1996-02-24
+I01063,C0402,Clarinete,Yamaha,,S113052,,1995-09-04
+I01064,C0402,Flauta traversa,Yamaha,,S659453,,1991-12-20
+I01065,C0402,Clarinete,Jupiter,JU-134,S464373,Grenadilla,2011-09-11
+I01066,C0402,Oboe,Yamaha,YA-828,S682251,Grenadilla,2012-12-17
+I01067,C0402,Saxofón,Yamaha,YA-470,S946538,Arce,2018-06-29
+I01068,C0402,Flauta traversa,Armstrong,AR-788,S181306,Sintético,2019-10-08
+I01069,C0402,Otro,Yamaha,YA-647,S759870,Grenadilla,2018-02-06
+I01070,C0402,Fagot,Heckel,HE-114,S619241,Arce,2023-05-15
+I01071,C0402,Fagot,Heckel,HE-918,No disponible,Arce,1997-11-17
+I01072,C0403,Saxofón,Jupiter,JU-100,S743556,Sintético,1992-07-01
+I01073,C0403,Clarinete,Buffet Crampon,BU-330,No disponible,Sintético,2008-03-02
+I01074,C0403,Fagot,Fox,,S920427,Arce,2011-07-09
+I01075,C0403,Clarinete,Yamaha,YA-133,S856531,Sintético,1997-11-11
+I01076,C0403,Flauta traversa,Jupiter,JU-594,S415351,Ébano,1998-07-24
+I01077,C0403,flauta trav.,Jupiter,JU-480,S796311,Sintético,2013-03-27
+I01078,C0403,Saxofón,Conn,CO-767,S595890,Arce,2001-04-09
+I01079,C0403,Fagot,Schreiber,SC-763,S766553,Arce,1992-06-12
+I01080,C0403,Oboe,Fox,FO-964,S516646,Grenadilla,1993-09-08
+I01081,C0403,Clarinete,Yamaha,YA-251,S795625,Sintético,2008-08-24
+I01082,C0403,Otro,Fox,FO-459,S565657,Sintético,2003-10-08
+I01083,C0404,Oboe,Howarth,HO-172,No disponible,Grenadilla,2011-08-17
+I01084,C0404,Flauta traversa,Gemeinhardt,GE-275,No disponible,Ébano,
+I01085,C0404,Fagot,Fox,FO-537,S494890,Arce,1992-02-20
+I01086,C0404,Flauta traversa,Pearl,PE-717,S798659,Ébano,2014-05-03
+I01087,C0404,Oboe,Loree,LO-192,S219407,Grenadilla,
+I01088,C0404,Clarinete,Leblanc,LE-886,S953977,Grenadilla,2019-09-01
+I01089,C0404,Oboe,Howarth,HO-838,S372029,Ébano,2006-08-22
+I01090,C0404,Saxofón,Keilwert,KE-237,S198483,Sintético,1999-06-10
+I01091,C0404,Fagot,Fox,FO-702,No disponible,Arce,2006-10-06
+I01092,C0404,OBOE,Yamaha,YA-531,No disponible,Ébano,2007-02-13
+I01093,C0404,Fagot,Schreiber,SC-987,S218545,Arce,
+I01094,C0405,Fagot,Yamaha,YA-912,S241984,Arce,2018-02-18
+I01095,C0405,Oboe,Fox,FO-542,S840122,Grenadilla,2016-06-05
+I01096,C0405,Flauta traversa,Armstrong,AR-807,S835058,Ébano,2013-05-18
+I01097,C0405,Fagot,Schreiber,SC-972,No disponible,Arce,2005-03-12
+I01098,C0405,oboe,Howarth,HO-614,S672829,Grenadilla,2005-01-26
+I01099,C0405,Saxofón,Selmer,SE-678,S439855,,2014-08-22
+I01100,C0405,OBOE,Yamaha,YA-589,S379928,Grenadilla,2002-02-05
+I01101,C0405,Flauta traversa,Pearl,PE-487,S316547,Ébano,
+I01102,C0405,Flauta traversa,Armstrong,AR-758,S594154,Ébano,
+I01103,C0405,Otro,Yamaha,YA-443,S672831,Sintético,
+I01104,C0406,Clarinete,Yamaha,YA-310,S161764,Grenadilla,1993-05-16
+I01105,C0407,Flauta traversa,Gemeinhardt,GE-809,No disponible,Grenadilla,2009-03-27
+I01106,C0407,Saxofón,Selmer,SE-948,S802771,Arce,2017-10-16
+I01107,C0408,Clarinete,Selmer,SE-370,S149230,Grenadilla,1994-07-27
+I01108,C0409,Flauta traversa,Armstrong,AR-421,No disponible,Ébano,2002-07-01
+I01109,C0410,Flauta traversa,Gemeinhardt,GE-477,S831338,Ébano,2023-09-14
+I01110,C0411,Flauta traversa,Gemeinhardt,GE-291,No disponible,Sintético,2024-03-13
+I01111,C0412,Saxofón,Selmer,SE-777,S875475,Sintético,2004-01-16
+I01112,C0413,Saxofon,Yamah,YA-962,S700900,Arce,2011-06-03
+I01113,C0413,Saxofón,Conn,CO-550,S525000,Sintético,1991-11-14
+I01114,C0414,Otro,Armstrong,AR-111,No disponible,Sintético,2002-05-06
+I01115,C0415,Otro,Armstrong,AR-736,S272072,Sintético,2023-01-24
+I01116,C0415,Clarinete,Selmer,SE-664,S238076,Sintético,2019-08-31
+I01117,C0346,Clarinete,Buffet Crampon,BU-990,S250627,Sintético,1992-03-12
+I01118,C0222,Saxofón,Keilwerth,KE-546,S253723,Sintético,2024-06-29
+I01119,C0066,Saxofón,Yamaha,YA-391,S949520,Sintético,1990-05-16
+I01120,C0260,Saxofón,Keilwerth,KE-572,S660767,Sintético,2009-02-26
+I01121,C0358,oboe,Howarth,HO-735,S521144,Ébano,2022-01-27
+I01122,C0068,Flauta traversa,Gemeinhardt,GE-651,No disponible,Grenadilla,1994-05-14
+I01123,C0335,Oboe,Loree,,S787553,Grenadilla,1990-05-07
+I01124,C0127,Flauta traversa,Jupiter,JU-371,S557764,Ébano,2008-05-08
+I01125,C0377,Sax,Yamaha,YA-447,S602126,Sintético,1991-04-11
+I01126,C0362,Saxofón,Yamaha,YA-478,S921276,Sintético,2022-06-19
+I01127,C0403,Clarinete,Selmer,SE-429,S285589,Sintético,1992-12-16
+I01128,C0385,Oboe,Howarth,,No disponible,Grenadilla,1995-04-08
+I01129,C0389,Oboe,Yamah,YA-261,No disponible,Ébano,1990-11-25
+I01130,C0389,Saxofón,Yamaha,YA-891,S602702,Sintético,2010-08-01
+I01131,C0399,Fagot,Fox,FO-767,No disponible,Arce,2019-05-05
+I01132,C0392,Clarinet,Jupiter,JU-134,S378941,Sintético,1995-01-25
+I01133,C0325,Oboe,Loree,LO-177,S704227,Grenadilla,
+I01134,C0397,Clarinete,Yamaha,YA-341,S227541,Grenadilla,2010-09-06
+I01135,C0393,Clarinete,Jupiter,JU-815,S165350,Grenadilla,1990-12-26
+I01136,C0128,Flauta traversa,Pearl,PE-782,S948583,Sintético,2009-06-22
+I01137,C0060,Saxofón,Selmer,SE-852,S918313,Sintético,2012-02-02
+I01138,C0393,Oboe,Fox,FO-243,S815039,Ébano,2011-06-06
+I01139,C0026,Flauta Traversa,Jupite,JU-747,S867532,Grenadilla,
+I01140,C0363,Clarinete,Buffet Crampon,BU-476,S260763,Ébano,1993-01-23
+I01141,C0357,Flauta traversa,Jupiter,JU-840,S191686,Ébano,
+I01142,C0146,Saxofón,Jupiter,,S189082,Sintético,2022-03-25
+I01143,C0337,Flauta traversa,Jupiter,,S118219,Ébano,
+I01144,C0366,Saxofón,Conn,CO-666,No disponible,Sintético,2002-09-24
+I01145,C0246,Flauta traversa,Gemeinhardt,GE-422,S850536,Ébano,
+I01146,C0011,Otro,Fox,FO-420,S991316,Grenadilla,
+I01147,C0356,Clarinete,Leblanc,LE-474,S869550,Sintético,2012-07-24
+I01148,C0044,Oboe,Loree,LO-964,S849331,Grenadilla,2020-10-20
+I01149,C0325,Oboe,Fox,FO-420,S376198,Grenadilla,2000-08-30
+I01150,C0385,Saxofon,Keilwerth,KE-753,S792201,Sintético,2007-09-14
+I01151,C0329,Clarinete,Yamaha,YA-950,S112458,Grenadilla,2002-03-21
+I01152,C0337,Clarinete,Buffet Crampon,BU-311,No disponible,Grenadilla,
+I01153,C0325,Sax,Selmer,SE-254,S864084,Arce,2000-04-26
+I01154,C0341,Clarinete,,BU-222,No disponible,Sintético,2016-05-04
+I01155,C0376,Otro,Armstrong,AR-526,S166487,Sintético,2008-09-06
+I01156,C0369,Saxofón,Selmer,SE-245,S851200,Sintético,1993-12-08
+I01157,C0373,Saxofón,Conn,CO-893,No disponible,Sintético,2006-10-06
+I01158,C0347,Clarinete,Selmer,SE-190,S186216,Sintético,1990-01-12
+I01159,C0280,Clarinete,Leblan,LE-642,S189062,Grenadilla,2002-01-16
+I01160,C0266,Clarinete,Jupite,JU-415,S369461,,2007-01-14
+I01161,C0086,Otro,Yamaha,YA-781,S250102,Sintético,1999-02-26
+I01162,C0372,Saxofón,Yamaha,YA-601,No disponible,Arce,2021-12-29
+I01163,C0319,Saxofón,Keilwerth,KE-531,S650399,Arce,2008-06-25
+I01164,C0360,Clarinete,Selmer,,No disponible,Ébano,1999-12-15
+I01165,C0398,Flauta traversa,Armstrong,,S796971,Sintético,2004-04-09
+I01166,C0371,Clarinete,Yamaha,YA-954,S546097,Sintético,2000-06-02
+I01167,C0363,Flauta traversa,Jupiter,JU-101,S515053,Ébano,2002-02-05
+I01168,C0403,Flauta traversa,Armstrong,AR-405,S415877,Ébano,2001-04-13
+I01169,C0398,Flauta traversa,Yamaha,YA-962,S321329,Grenadilla,2004-02-18
+I01170,C0323,Clarinete,Selmer,SE-631,S378763,Grenadilla,2016-05-21
+I01171,C0296,Saxofón,Keilwerth,KE-325,S261523,,2007-04-01
+I01172,C0372,Oboe,Fox,FO-677,S881430,Grenadilla,
+I01173,C0324,Otro,Armstron,AR-794,S351853,Sintético,
+I01174,C0245,Clarinete,Leblanc,LE-381,S802254,Sintético,
+I01175,C0400,Flauta traversa,Pearl,PE-237,S126751,Sintético,
+I01176,C0196,Saxofón,Conn,CO-950,S686558,Sintético,1991-05-04
+I01177,C0099,Flauta traversa,Pearl,PE-115,S310339,Grenadilla,2003-04-23
+I01178,C0321,Clarinete,Jupiter,JU-251,No disponible,Grenadilla,1999-02-13
+I01179,C0383,Flauta traversa,Pearl,PE-236,S464193,,2004-06-05
+I01180,C0350,Saxofón,Keilwerth,KE-737,No disponible,Sintético,2004-06-26
+I01181,C0282,Saxofón,Yamaha,YA-749,S906812,Sintético,2005-02-25
+I01182,C0053,Clarinete,Buffet Crampon,BU-859,S308779,Sintético,
+I01183,C0386,Clarinete,Yamaha,YA-558,S839423,Grenadilla,1993-06-24
+I01184,C0379,Flauta traversa,Pearl,PE-275,S913564,Sintético,
+I01185,C0350,Flauta traversa,Pearl,PE-449,S742018,Sintético,1991-07-30
+I01186,C0356,Flauta traversa,Jupiter,JU-536,S602126,Ébano,2000-08-17
+I01187,C0039,Clarinete,Leblanc,LE-489,No disponible,,2018-04-26
+I01188,C0197,Flauta traversa,Jupiter,JU-786,S831354,Grenadilla,2002-05-03
+I01189,C0384,Saxofón,Yamaha,YA-938,S926877,Sintético,
+I01190,C0357,Clarinete,Selme,SE-392,S362779,Grenadilla,2005-05-30
+I01191,C0337,Clarinete,Yamaha,YA-952,S315942,Ébano,
+I01192,C0415,Clarinete,Leblanc,LE-164,S107884,Grenadilla,2007-03-29
+I01193,C0088,Flauta traversa,Gemeinhardt,GE-505,S617123,Grenadilla,2004-10-08
+I01194,C0400,Clarinete,Leblanc,LE-140,S184167,,2000-07-19
+I01195,C0182,fagot,Schreiber,SC-635,S400606,Arce,2014-01-31
+I01196,C0389,Clarinete,Yamaha,YA-415,S986072,Ébano,2011-11-19
+I01197,C0323,Clarinete,Selme,SE-463,No disponible,Sintético,2016-11-20
+I01198,C0182,Flauta traversa,Gemeinhardt,GE-227,S758470,Ébano,2002-09-25
+I01199,C0392,Clarinete,Buffet Crampon,BU-849,No disponible,Grenadilla,
+I01200,C0237,Clarinete,Jupiter,JU-808,S548345,Sintético,1999-03-30
+I01201,C0106,Saxofón,Keilwerth,KE-452,S952353,Arce,2019-08-20
+I01202,C0146,Oboe,Yamaha,YA-776,S110971,Grenadilla,2022-04-16
+I01203,C0143,Oboe,Yamah,YA-446,S457595,Grenadilla,2008-11-17
+I01204,C0318,Flauta traversa,Jupiter,JU-828,S498670,Ébano,1993-05-19
+I01205,C0192,Flauta traversa,Pearl,PE-124,S210446,Grenadilla,
+I01206,C0391,Flauta traversa,Gemeinhardt,GE-288,S232995,Grenadilla,2006-03-23
+I01207,C0116,Clarinete,Selmer,SE-929,S990824,Grenadilla,2000-06-17
+I01208,C0376,Flauta traversa,Gemeinhardt,GE-907,S871802,Sintético,2007-06-25
+I01209,C0008,Flauta traversa,Jupiter,JU-918,S257848,Sintético,2017-10-09
+I01210,C0091,Otro,,FO-149,S887063,Grenadilla,2020-08-05
+I01211,C0256,Clarinete,Leblanc,LE-293,S343267,Sintético,1999-04-08
+I01212,C0289,Flauta traversa,Yamaha,YA-723,S304109,Grenadilla,
+I01213,C0381,Oboe,Howarth,HO-563,No disponible,,2012-01-24
+I01214,C0265,Oboe,Fox,FO-319,S629884,Grenadilla,
+I01215,C0351,Oboe,,YA-114,S874479,Grenadilla,1992-06-11
+I01216,C0272,Clarinete,Buffet Crampon,BU-777,S690674,Grenadilla,2004-10-08
+I01217,C0353,Saxofón,Yamaha,YA-374,S296371,Sintético,2009-06-16
+I01218,C0386,Flauta traversa,Jupiter,JU-373,S500045,Grenadilla,1990-03-18
+I01219,C0378,Clarinete,Selmer,SE-602,S919166,Sintético,1992-04-22
+I01220,C0002,Clarinete,Jupiter,,S893885,,2015-08-07
+I01221,C0160,Flauta traversa,Jupiter,JU-222,S318328,Ébano,2007-05-17
+I01222,C0399,Flauta Traversa,Yamaha,YA-872,No disponible,Ébano,1992-04-19
+I01223,C0368,Clarinete,Jupiter,JU-332,S681459,Sintético,1993-10-24
+I01224,C0337,Saxofón,Keilwerth,KE-423,S668969,Arce,2020-03-04
+I01225,C0324,Flauta Traversa,Yamaha,YA-485,S858237,Grenadilla,2019-12-31
+I01226,C0311,Flauta traversa,Yamaha,YA-527,S877710,Ébano,
+I01227,C0362,Clarinete,Yamaha,YA-325,S586965,Grenadilla,2017-08-19
+I01228,C0125,Flauta traversa,Jupiter,JU-783,S762018,Sintético,2017-03-09
+I01229,C0248,Saxofón,Keilwerth,KE-137,S634264,Sintético,2000-12-07
+I01230,C0338,Flauta traversa,Yamaha,YA-673,S186378,Ébano,2009-04-13
+I01231,C0390,Fagot,Heckel,HE-238,S915099,Arce,1992-03-13
+I01232,C0074,Clarinete,Yamaha,YA-669,S645009,Grenadilla,2009-03-16
+I01233,C0400,Fagot,Fox,FO-153,S343838,Arce,
+I01234,C0218,Flauta traversa,Jupiter,JU-533,S606883,Sintético,
+I01235,C0396,Oboe,Loree,,S140340,Grenadilla,2002-10-03
+I01236,C0167,Flauta traversa,Armstrong,AR-802,No disponible,Sintético,1997-11-21
+I01237,C0273,Flauta traversa,Pearl,PE-832,No disponible,Sintético,2009-08-28

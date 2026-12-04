@@ -1,0 +1,24 @@
+1193 575
+base 5.607 meta 4.486
+base RF_abs val 4.836 test 4.606
+base HGB_abs val 5.229 test 4.548
++material RF_abs val 4.806 test 4.586
++material HGB_abs val 5.218 test 4.547
++marca RF_abs val 4.812 test 4.634
++marca HGB_abs val 5.219 test 4.617
++cliente RF_abs val 4.776 test 4.618
++cliente HGB_abs val 5.206 test 4.552
++edad RF_abs val 4.834 test 4.579
++edad HGB_abs val 5.21 test 4.551
++prev RF_abs val 4.825 test 4.649
++prev HGB_abs val 5.242 test 4.633
++cargatipo RF_abs val 4.867 test 4.58
++cargatipo HGB_abs val 5.065 test 4.522
++dow RF_abs val 4.812 test 4.682
++dow HGB_abs val 5.247 test 4.535
+todo RF_abs val 4.805 test 4.75
+todo HGB_abs val 5.111 test 4.642
+mat+cli+cargatipo RF_abs val 4.807 test 4.608
+mat+cli+cargatipo HGB_abs val 5.057 test 4.553
++luthier (solo informativo) RF_abs test 4.586
++luthier (solo informativo) HGB_abs test 4.48

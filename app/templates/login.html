@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% from "_ico.html" import ico %}{% block t %}Ingreso{% endblock %}{% block flash %}{% endblock %}{% block c %}
+<div class="login-split">
+<section class="login-brand">
+<svg class="cuerdas" viewBox="0 0 800 900" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#9fc4f2" stroke-width="1.2"><path d="M-20 140 C 200 100, 420 220, 840 160" opacity=".35"/><path d="M-20 200 C 220 170, 430 280, 840 230" opacity=".3"/><path d="M-20 260 C 240 240, 440 340, 840 300" opacity=".25"/><path d="M-20 320 C 260 310, 450 400, 840 370" opacity=".2"/><path d="M-20 380 C 280 380, 460 460, 840 440" opacity=".15"/><path d="M-20 440 C 300 450, 470 520, 840 510" opacity=".1"/></svg>
+<div class="lb-top"><div class="logo" aria-hidden="true">MC</div><span>Musicales Carol</span></div>
+<div class="lb-main"><h1>El taller de lutería, ordenado y a la mano</h1>
+<p>Órdenes, presupuestos, materiales y entregas en un solo lugar, con ayuda para no olvidar nada.</p>
+<ul class="lb-feats">
+<li><span class="fi">{{ ico('list',20) }}</span><div><b>Cada orden, paso a paso</b><span class="d">Del ingreso del instrumento a la entrega, con control de calidad.</span></div></li>
+<li><span class="fi">{{ ico('clock',20) }}</span><div><b>Entregas a tiempo</b><span class="d">Alertas de vencimientos y tareas pendientes.</span></div></li>
+<li class="asis"><span class="fi">{{ ico('bot',20) }}</span><div><b>Asistente virtual</b><span class="d">Sugiere plazos realistas y avisa qué órdenes pueden retrasarse.</span></div></li>
+</ul></div>
+<div class="lb-foot">Versión de demostración · todos los datos son ficticios</div>
+</section>
+<section class="login-form"><div class="lf-card">
+<h2>Bienvenido</h2><p class="sub">Ingrese con su cuenta del taller.</p>
+{% with m = get_flashed_messages(with_categories=true) %}{% for c,t in m %}<div class="flash {{ c }}" role="alert">{{ t }}</div>{% endfor %}{% endwith %}
+<form method="post"><input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+<label for="correo">Correo electrónico</label><div class="campo">{{ ico('mail',19) }}<input id="correo" name="correo" type="email" required autofocus autocomplete="username" placeholder="nombre@correo.com"></div>
+<label for="clave">Contraseña</label><div class="campo">{{ ico('lock',19) }}<input id="clave" name="clave" type="password" required autocomplete="current-password" placeholder="Su contraseña"><button type="button" class="ver" id="ver" aria-label="Mostrar u ocultar la contraseña">{{ ico('eye',19) }}</button></div>
+<p><button class="btn grande">Ingresar</button></p></form>
+<p class="lf-mini"><a href="{{ url_for('auth.recuperar') }}">¿Olvidó su contraseña?</a></p>
+<div class="lf-demo"><b>Versión de demostración</b><p>Toque un perfil para llenar el formulario (clave <b>Taller2026!</b>).</p>
+<div class="chips"><button type="button" class="chip" data-u="encargado@taller.test">Encargado</button><button type="button" class="chip" data-u="l1@taller.test">Luthier</button><button type="button" class="chip" data-u="admin@taller.test">Administrador</button></div></div>
+</div></section></div>{% endblock %}
+{% block js %}<script>document.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){document.getElementById('correo').value=b.dataset.u;document.getElementById('clave').value='Taller2026!';document.getElementById('clave').focus();};});
+var v=document.getElementById('ver');if(v)v.onclick=function(){var c=document.getElementById('clave');c.type=c.type==='password'?'text':'password';c.focus();};</script>{% endblock %}

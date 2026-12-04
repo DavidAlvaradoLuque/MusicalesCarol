@@ -1,0 +1,2 @@
+# Las librerías del modelo ahora están en requirements.txt (el asistente solo funciona con el modelo).
+-r requirements.txt

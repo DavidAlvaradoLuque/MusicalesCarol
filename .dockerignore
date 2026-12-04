@@ -1,0 +1,6 @@
+.venv
+__pycache__
+taller.db*
+.secret_key
+tests
+.env

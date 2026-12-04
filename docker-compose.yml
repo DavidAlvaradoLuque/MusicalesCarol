@@ -1,0 +1,10 @@
+# Uso:  docker compose up -d --build   y luego una sola vez:  docker compose exec taller python seed.py   (solo para la demostración con datos ficticios)
+services:
+  taller:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    volumes: ["datos:/datos"]      # la base y los modelos viven aquí y sobreviven a reinicios
+    restart: unless-stopped
+volumes:
+  datos:

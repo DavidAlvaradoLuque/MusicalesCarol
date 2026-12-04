@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block t %}Cliente{% endblock %}{% block c %}<h2>{{ 'Nuevo cliente' if nuevo else 'Editar cliente' }}</h2><p class="sub">Los campos con * son obligatorios.</p>
+<form class="card" method="post" style="max-width:640px"><input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+<label for="nombre">Nombre *</label><input id="nombre" name="nombre" value="{{ c.nombre or '' }}" required>
+<div class="row"><div><label for="tc">Tipo de cliente *</label><select id="tc" name="tipo_cliente">{% for t in ['particular','escuela','orquesta'] %}<option {{ 'selected' if c.tipo_cliente==t }}>{{ t }}</option>{% endfor %}</select></div>
+<div><label for="id">Identificación * (única)</label><input id="id" name="identificacion" value="{{ c.identificacion or '' }}" required></div></div>
+<div class="row"><div><label for="tel">Teléfono</label><input id="tel" name="telefono" value="{{ c.telefono or '' }}"></div><div><label for="co">Correo</label><input id="co" name="correo" value="{{ c.correo or '' }}"></div></div>
+<label for="dir">Dirección</label><input id="dir" name="direccion" value="{{ c.direccion or '' }}"><p><button class="btn">Guardar</button> <a class="btn sec" href="{{ url_for('core.clientes') }}">Cancelar</a></p></form>{% endblock %}

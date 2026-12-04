@@ -1,0 +1,6 @@
+id_usuario,nombre,rol,correo
+U01,Luthier 1 (maderas),Luthier,l1@taller.test
+U02,Luthier 2 (llaves),Luthier,l2@taller.test
+U03,Luthier 3 (afinación),Luthier,l3@taller.test
+U04,Encargado de taller,Encargado de taller,encargado@taller.test
+U05,Administrador,Administrador,admin@taller.test

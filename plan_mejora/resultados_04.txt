@@ -1,0 +1,5 @@
+top validación:
+4.769 {'learning_rate': 0.05, 'max_iter': 150, 'max_leaf_nodes': 4, 'min_samples_leaf': 10}
+4.776 {'learning_rate': 0.1, 'max_iter': 150, 'max_leaf_nodes': 4, 'min_samples_leaf': 10}
+4.781 {'learning_rate': 0.03, 'max_iter': 300, 'max_leaf_nodes': 4, 'min_samples_leaf': 10}
+base 5.607 HGB tuned 4.945 RF 4.58 mezcla 4.679

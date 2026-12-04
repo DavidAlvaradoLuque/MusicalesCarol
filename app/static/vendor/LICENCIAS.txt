@@ -1,0 +1,4 @@
+Componentes de terceros incluidos para que la aplicación funcione sin conexión a internet:
+- Inter (tipografía) - SIL Open Font License 1.1 - https://rsms.me/inter  (paquete @fontsource-variable/inter)
+- Chart.js 4.6.1 (gráficos) - MIT - https://www.chartjs.org
+- Lucide (íconos, copiados en templates/_ico.html) - ISC - https://lucide.dev

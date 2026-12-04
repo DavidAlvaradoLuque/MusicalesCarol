@@ -1,0 +1,416 @@
+id_cliente,nombre,tipo_cliente,identificacion,direccion,telefono,correo,estado
+C0001,Andrés López Sánchez,particular,CC 1941528486,Calle 109 # 77-91,3293755843,,Activo
+C0002,Sebastián Montoya Barrios,particular,CC 799259455,Calle 2 # 98-80,3280545207,sebastian.barrios10@correo.test,Activo
+C0003,Alejandro Reyes Acosta,particular,CC 227267422,Calle 84 # 95-23,3198254447,alejandro.acosta21correo.test,Inactivo
+C0004,Santiago Castro Montoya,particular,CC 367721190,Calle 24 # 68-80,3026245334,,Activo
+C0005,Ricardo Fuentes Gutiérrez,particular,CC 1579629085,,3241247357,ricardo.gutierrez80@correo.test,Activo
+C0006,Jorge Campos Martínez,particular,CC 1050485278,Calle 64 # 53-81,3121063078,jorge.martinez66@correo.test,Activo
+C0007,Miguel Jiménez Rodríguez,particular,CC 196265355,Calle 65 # 14-85,3024510010,miguel.rodriguez48@correo.test,Activo
+C0008,Paula Vargas Moreno,particular,CC 498252089,Calle 35 # 78-21,,,Inactivo
+C0009,Miguel Cárdenas Castro,particular,CC 131511828,Calle 29 # 5-63,3278771372,,Activo
+C0010,Natalia Cortés Montoya,particular,CC 1196010279,,3062565551,natalia.montoya20@correo.test,Activo
+C0011,Paula Mejía Torres,particular,CC 1703635723,Calle 53 # 25-56,3092470752,,Inactivo
+C0012,Nicolás Rodríguez Moreno,particular,CC 387666186,,3274149672,,Activo
+C0013,Juan Ospina Campos,particular,CC 124667965,Calle 30 # 16-42,,juan.campos17@correo.test,Activo
+C0014,Andrés Sánchez Mendoza,particular,CC 1551297725,Calle 63 # 18-64,3122049718,,Activo
+C0015,Juan Montoya Jiménez,particular,CC 1411819648,Calle 66 # 55-76,3279382872,juan.jimenez60correo.test,Activo
+C0016,Juan Cortés Montoya,particular,CC 358953536,Calle 115 # 13-15,3220770840,juan.montoya39@correo.test,Activo
+C0017,Lina Mendoza Acosta,particular,CC 314592506,Calle 19 # 82-36,3078420394,lina.acosta14@correo.test,Activo
+C0018,Verónica Reyes Fuentes,particular,CC 1880136241,,3269485929,,Activo
+C0019,Mónica Duarte Martínez,particular,1297382439,Calle 83 # 21-47,3082542899,monica.martinez41@correo.test,Activo
+C0020,Nicolás Peña Parra,particular,1045545691,Calle 40 # 35-79,3278750964,,Activo
+C0021,Isabela Parra Cortés,particular,CC 79351462,,3092245169,isabela.cortes23@correo.test,Activo
+C0022,Daniel Gutiérrez Londoño,particular,CC 1841995859,Calle 1 # 83-45,3067408186,,Activo
+C0023,Juliana Castro Peña,particular,CC 1966398796,Calle 92 # 82-84,3122041318,juliana.pena18@correo.test,Activo
+C0024,Santiago Salazar Salazar,particular,CC 1215013306,,3297887950,santiago.salazar38@correo.test,Activo
+C0025,Verónica Mejía Díaz,particular,CC 671065985,Calle 89 # 10-56,3242360587,,Activo
+C0026,Lucía Vargas Martínez,particular,CC 823757512,,3247251718,lucia.martinez69@correo.test,Activo
+C0027,Juan Herrera Silva,particular,CC 496495327,Calle 61 # 43-83,3070869718,juan.silva81@correo.test,Activo
+C0028,Camila Gutiérrez Cortés,particular,CC 845012540,Calle 27 # 63-94,3187344382,camila.cortes90@correo.test,Activo
+C0029,Héctor Martínez Navarro,particular,CC 696195335,Calle 111 # 14-20,3178467036,hector.navarro69@correo.test,Activo
+C0030,Verónica Gómez Rodríguez,particular,CC 319825560,,3162786885,veronica.rodriguez70@correo.test,Activo
+C0031,Juliana Restrepo Peña,particular,CC 1985765094,,3069774587,juliana.pena51@correo.test,Activo
+C0032,Alejandro Vargas Cabrera,particular,CC 802299740,Calle 67 # 21-8,3215855988,alejandro.cabrera96@correo.test,Inactivo
+C0033,Diana Cárdenas Jiménez,particular,CC 1207698152,,3012604091,diana.jimenez74@correo.test,Activo
+C0034,Isabela Mejía Montoya,particular,CC 1561978791,Calle 73 # 29-20,3216100572,,Activo
+C0035,Sebastián Vargas Londoño,particular,CC 1507284769,Calle 66 # 94-7,3182431017,sebastian.londono91@correo.test,Activo
+C0036,Andrés Díaz Torres,particular,CC 633372283,Calle 111 # 52-20,3270100052,andres.torres68@correo.test,Activo
+C0037,Ricardo Herrera López,particular,CC 1629303493,,3063028501,ricardo.lopez88@correo.test,Activo
+C0038,María Montoya Cárdenas,particular,CC 1739404739,,3257097921,maria.cardenas13@correo.test,Activo
+C0039,Carlos Torres Montoya,particular,CC 1668163067,Calle 98 # 89-29,3097544561,carlos.montoya44@correo.test,Activo
+C0040,Sofía Martínez Mendoza,particular,CC 1649967589,,3112624982,sofia.mendoza37@correo.test,Activo
+C0041,Santiago García Mendoza,particular,CC 1618220937,Calle 76 # 92-8,3076291633,,Activo
+C0042,Lucía Sánchez Pérez,particular,CC 1889621328,Calle 92 # 14-20,3019786238,,Inactivo
+C0043,Laura Herrera Hernández,particular,CC 1578807128,,322959213,,Activo
+C0044,Juan Montoya Peña,particular,CC 855271242,,3180128374,juan.pena15@correo.test,Activo
+C0045,Andrés Ramírez López,particular,CC 698224458,,3157059650,andres.lopez59@correo.test,Activo
+C0046,Andrés Duarte Gutiérrez,particular,CC 1021184445,Calle 103 # 28-88,3148126250,andres.gutierrez35@correo.test,Activo
+C0047,Pedro Barrios Ortiz,particular,CC 507288282,Calle 104 # 7-72,3284535814,pedro.ortiz73@correo.test,Activo
+C0048,Sebastián Gómez Reyes,particular,CC 108243828,Calle 80 # 23-54,3159579505,sebastian.reyes83@correo.test,Activo
+C0049,Pedro Moreno Mendoza,particular,CC 979564023,Calle 36 # 41-83,3161328381,,Inactivo
+C0050,Andrea Rojas Fuentes,particular,CC 1980757798,,3253951296,andrea.fuentes2@correo.test,Activo
+C0051,Valentina Herrera Duarte,particular,CC 563250173,Calle 20 # 37-88,3232465858,,Activo
+C0052,Andrea Silva Gómez,particular,CC 1008653141,Calle 86 # 64-33,3114276830,andrea.gomez57@correo.test,Activo
+C0053,Nicolás Duarte Barrios,particular,CC 1764759122,Calle 119 # 68-3,3056223768,nicolas.barrios19@correo.test,Activo
+C0054,María García Torres,particular,CC 1911543425,Calle 52 # 45-63,3191749489,maria.torres62@correo.test,Activo
+C0055,Mónica Reyes Castro,particular,1918581427,Calle 14 # 89-47,3012229822,monica.castro62@correo.test,Activo
+C0056,Sofía Cárdenas Silva,particular,CC 1602300579,,3257027292,sofia.silva41@correo.test,Activo
+C0057,Miguel Hernández Acosta,particular,CC 441740851,Calle 26 # 62-66,3038918518,miguel.acosta5@correo.test,Activo
+C0058,Felipe Torres Martínez,particular,CC 110363936,,3218274371,,Activo
+C0059,Daniela Fuentes Castro,particular,CC 280471630,,3120009635,daniela.castro93@correo.test,Activo
+C0060,Carolina Castro López,particular,CC 327763675,Calle 46 # 57-2,3067317431,carolina.lopez8@correo.test,Activo
+C0061,Alejandro Martínez Ospina,particular,CC 527636249,Calle 79 # 24-27,3138309033,alejandro.ospina3@correo.test,Activo
+C0062,Jorge Gutiérrez Cano,particular,CC 667671298,,3068937060,jorge.cano34@correo.test,Activo
+C0063,Carolina Pérez Cabrera,particular,CC 244600876,,3267216717,carolina.cabrera78@correo.test,Activo
+C0064,Isabela Pérez Mejía,particular,CC 576325043,Calle 16 # 32-17,3071823221,isabela.mejia98@correo.test,Activo
+C0065,Sara Reyes Peña,particular,CC 1367597992,Calle 62 # 44-94,3025354607,sara.pena85@correo.test,Activo
+C0066,Laura Cano Cano,particular,CC 1298921468,,3226703864,laura.cano9@correo.test,Activo
+C0067,Mónica Herrera Cárdenas,particular,CC 840958477,Calle 14 # 63-1,3149033832,monica.cardenas37@correo.test,Inactivo
+C0068,Verónica García Acosta,particular,CC 960235350,,3090275326,veronica.acosta57@correo.test,Activo
+C0069,Manuela Torres Martínez,particular,CC 859469176,Calle 36 # 73-37,3263935649,manuela.martinez9@correo.test,Activo
+C0070,Carlos Ospina Londoño,particular,CC 120895489,Calle 89 # 27-34,3064093721,,Activo
+C0071,Daniel Silva Salazar,particular,CC 271533862,Calle 53 # 10-93,,daniel.salazar62@correo.test,Activo
+C0072,Verónica Vargas Acosta,particular,CC 799352536,,3119631479,veronica.acosta13@correo.test,Activo
+C0073,Carolina Torres Reyes,particular,CC 1620626919,Calle 77 # 18-33,3258272654,carolina.reyes77@correo.test,Inactivo
+C0074,Natalia Silva Ramírez,particular,CC 800692918,Calle 12 # 48-87,3137505582,natalia.ramirez44@correo.test,Activo
+C0075,Felipe Cortés Sánchez,particular,CC 732551684,,318853351,felipe.sanchez57@correo.test,Inactivo
+C0076,Lucía Montoya Vargas,particular,CC 1420242053,Calle 58 # 89-6,3292465885,lucia.vargas76@correo.test,Activo
+C0077,Andrés Cano Londoño,particular,CC 17182137,Calle 5 # 63-32,3234573910,andres.londono52@correo.test,Activo
+C0078,Daniela Parra Reyes,particular,CC 1713937253,,3044561360,daniela.reyes28@correo.test,Activo
+C0079,Gabriela Rodríguez Peña,particular,CC 1559606347,,3183350900,gabriela.pena63@correo.test,Activo
+C0080,Ricardo López Ramírez,particular,CC 313308757,,3229022977,,Activo
+C0081,Andrea Salazar Pérez,particular,CC 870985193,,3145600216,andrea.perez31@correo.test,Activo
+C0082,Jorge Salazar Pérez,particular,438026884,Calle 60 # 57-45,3072865333,jorge.perez23@correo.test,Activo
+C0083,Mateo Restrepo Acosta,particular,1641778963,Calle 11 # 96-49,3042769588,,Activo
+C0084,Camila Rojas Pérez,particular,CC 411602206,,3096813119,camila.perez95@correo.test,Activo
+C0085,Pedro Mejía Moreno,particular,CC 612942642,,3039208046,pedro.moreno1@correo.test,Activo
+C0086,Manuela García Fuentes,particular,CC 74074608,Calle 17 # 85-82,3116467695,manuela.fuentes2@correo.test,Inactivo
+C0087,Lucía Salazar Díaz,particular,CC 595436137,Calle 99 # 16-97,3159343373,lucia.diaz61@correo.test,Activo
+C0088,Mateo Sánchez Pérez,particular,CC 939932872,,3043450357,mateo.perez5@correo.test,Activo
+C0089,Daniel Fuentes Mendoza,particular,CC 512776464,Calle 6 # 16-38,3177053876,daniel.mendoza93@correo.test,Activo
+C0090,Ana Sánchez Díaz,particular,CC 886094177,Calle 95 # 26-43,,ana.diaz31@correo.test,Activo
+C0091,Camila Cano Cabrera,particular,CC 921104529,,3290639478,camila.cabrera4@correo.test,Activo
+C0092,Laura Jiménez Cortés,particular,CC 1213954237,Calle 11 # 38-1,3154054737,laura.cortes53@correo.test,Activo
+C0093,David Fuentes Torres,particular,CC 292265903,Calle 119 # 15-16,3122743331,,Activo
+C0094,Natalia Gutiérrez Campos,particular,CC 349907229,Calle 4 # 2-84,3216349797,,Inactivo
+C0095,Valentina Martínez Ortiz,particular,CC 398785618,Calle 17 # 24-35,3018283693,valentina.ortiz51@correo.test,Activo
+C0096,Valentina Londoño Barrios,particular,CC 1658135712,Calle 32 # 66-24,3235292642,valentina.barrios63@correo.test,Activo
+C0097,Isabela Cortés Acosta,particular,CC 1742563422,Calle 55 # 67-14,,isabela.acosta95@correo.test,Activo
+C0098,Andrea Gómez Londoño,particular,CC 1648518988,Calle 55 # 67-87,3214707931,andrea.londono96@correo.test,Activo
+C0099,Miguel Salazar Jiménez,particular,CC 672375935,Calle 79 # 10-86,3018861240,miguel.jimenez95@correo.test,Activo
+C0100,Valentina García Díaz,particular,CC 892205990,,3278687595,valentina.diaz47@correo.test,Activo
+C0101,Jorge Torres Martínez,particular,CC 55395839,Calle 92 # 25-97,3083545748,jorge.martinez19@correo.test,Activo
+C0102,Andrés Pérez García,particular,CC 1544910928,,3125053286,,Activo
+C0103,Nicolás López Castro,particular,CC 1064822517,,3163107514,nicolas.castro61@correo.test,Inactivo
+C0104,María Reyes Cano,particular,CC 1000100773,Calle 90 # 18-52,3143060731,maria.cano73@correo.test,Activo
+C0105,Andrés Restrepo Acosta,particular,CC 980840488,Calle 70 # 62-88,3159611195,andres.acosta77@correo.test,Activo
+C0106,Ana Campos Cortés,particular,1461137507,Calle 59 # 34-37,3227850564,ana.cortes67@correo.test,Inactivo
+C0107,David Londoño Peña,particular,CC 1177977215,Calle 37 # 96-84,,david.pena65@correo.test,Activo
+C0108,Andrés Rojas Rodríguez,particular,CC 1943047113,Calle 89 # 62-76,3219983998,andres.rodriguez26@correo.test,Activo
+C0109,Luis Peña Jiménez,particular,CC 956555916,Calle 90 # 58-70,3171869253,luis.jimenez70@correo.test,Activo
+C0110,David Salazar Cano,particular,CC 1675158596,Calle 72 # 30-29,3257439485,david.cano89@correo.test,Activo
+C0111,Sebastián Mejía Reyes,particular,CC 616176849,Calle 37 # 14-56,3253076941,sebastian.reyes95@correo.test,Inactivo
+C0112,Felipe Vargas Díaz,particular,CC 270805415,Calle 74 # 17-97,3053409386,felipe.diaz44@correo.test,Inactivo
+C0113,Sebastián Cano Cárdenas,particular,CC 1537168215,,3213657023,sebastian.cardenas9@correo.test,Activo
+C0114,Verónica Peña Herrera,particular,CC 751975747,Calle 40 # 75-71,3221923076,,Activo
+C0115,Héctor Díaz Rodríguez,particular,CC 1614126548,Calle 104 # 87-13,3275583653,,Activo
+C0116,Carolina López Fuentes,particular,CC 149242625,,3114559803,carolina.fuentes39@correo.test,Activo
+C0117,Natalia Gutiérrez Sánchez,particular,CC 1144420678,Calle 64 # 74-49,3249348853,natalia.sanchez66@correo.test,Activo
+C0118,Manuela Silva Ortiz,particular,CC 934218720,Calle 104 # 75-7,3250892314,,Inactivo
+C0119,Miguel Peña Ospina,particular,CC 1593302742,Calle 88 # 18-85,3250487831,miguel.ospina22@correo.test,Activo
+C0120,Camila Fuentes Jiménez,particular,CC 201276803,,3020056508,,Activo
+C0121,Gabriela Reyes Salazar,particular,CC 1871917552,,3137712526,gabriela.salazar96@correo.test,Activo
+C0122,Carolina Herrera Londoño,particular,CC 1026404113,,3228582311,,Activo
+C0123,Natalia Cano Moreno,particular,CC 86822439,Calle 34 # 32-66,3061555817,,Activo
+C0124,Nicolás Rojas Peña,particular,CC 244443665,Calle 107 # 77-39,3051279061,,Activo
+C0125,Sara Torres Barrios,particular,CC 778256524,,3297518695,sara.barrios65@correo.test,Activo
+C0126,María Cano Hernández,particular,CC 686954170,Calle 92 # 46-8,3158961076,maria.hernandez4@correo.test,Activo
+C0127,Sebastián Reyes Duarte,particular,CC 1223295506,Calle 64 # 21-47,3165933610,,Activo
+C0128,Laura Gutiérrez Ortiz,particular,CC 553173294,Calle 117 # 35-97,3251219364,laura.ortiz82@correo.test,Activo
+C0129,Daniel Pérez Londoño,particular,CC 832971483,,3237713672,daniel.londono22@correo.test,Activo
+C0130,Lina Moreno Cabrera,particular,CC 547522710,,3039128024,,Activo
+C0131,David Barrios Sánchez,particular,CC 1530913297,Calle 109 # 62-69,3099465203,david.sanchez38@correo.test,Activo
+C0132,Lina Ospina Silva,particular,CC 1175860819,,3294131477,lina.silva10@correo.test,Activo
+C0133,Mónica Rojas Mejía,particular,CC 1256152657,Calle 31 # 40-85,3191338271,,Activo
+C0134,Felipe Mejía Reyes,particular,1435610164,Calle 59 # 1-63,3269624902,felipe.reyes11@correo.test,Activo
+C0135,Sara Jiménez Fuentes,particular,CC 1280215228,Calle 8 # 4-45,3298387913,sara.fuentes9@correo.test,Inactivo
+C0136,Verónica Peña Pérez,particular,CC 345556647,Calle 79 # 92-49,3089790700,,Activo
+C0137,Santiago Castro Jiménez,particular,CC 1548198232,Calle 70 # 78-5,3098692493,santiago.jimenez65@correo.test,Inactivo
+C0138,Jorge Parra Cortés,particular,CC 1526684720,,3218632487,,Activo
+C0139,Carolina Gómez Ramírez,particular,CC 1868476993,Calle 26 # 38-12,,carolina.ramirez58@correo.test,Activo
+C0140,Verónica Vargas Ramírez,particular,CC 243993804,Calle 28 # 63-76,3043538907,veronica.ramirez30@correo.test,Activo
+C0141,Mateo Duarte Ramírez,particular,CC 21161163,Calle 58 # 19-35,,mateo.ramirez26@correo.test,Activo
+C0142,Lina Ramírez Cárdenas,particular,CC 1563680607,Calle 21 # 76-95,3119083610,,Activo
+C0143,Sebastián Pérez Salazar,particular,CC 745565233,,3012830116,,Inactivo
+C0144,Carlos Cárdenas Restrepo,particular,CC 1255870434,Calle 21 # 21-74,3279503481,carlos.restrepo26@correo.test,Inactivo
+C0145,Felipe García Moreno,particular,CC 1827492388,,3238827013,felipe.moreno25@correo.test,Activo
+C0146,Mónica Acosta Acosta,particular,CC 182720042,Calle 116 # 59-80,3298138977,monica.acosta50@correo.test,Activo
+C0147,Luis Mendoza Ramírez,particular,CC 1782798512,Calle 53 # 57-68,3149623264,luis.ramirez54@correo.test,Activo
+C0148,Felipe Mejía Hernández,particular,CC 142376753,Calle 66 # 95-75,3187249000,,Activo
+C0149,Andrés García Ramírez,particular,CC 122107666,Calle 1 # 9-49,3183276107,andres.ramirez91@correo.test,Activo
+C0150,Paula Ospina Restrepo,particular,CC 1983661509,Calle 81 # 46-51,3279004660,,Activo
+C0151,Mónica Rodríguez Gómez,particular,CC 1020249045,,3276243067,monica.gomez74@correo.test,Activo
+C0152,Andrés Cano Restrepo,particular,CC 499390309,Calle 54 # 4-11,3236948989,,Activo
+C0153,Lucía Martínez Salazar,particular,CC 1825707131,,3058503818,,Activo
+C0154,Santiago Peña Cabrera,particular,CC 573808142,,,,Inactivo
+C0155,Héctor Salazar López,particular,CC 637817895,Calle 17 # 42-35,3040541415,hector.lopez20@correo.test,Activo
+C0156,Sebastián Fuentes Montoya,particular,CC 1612242954,,3149172558,sebastian.montoya64@correo.test,Activo
+C0157,Mónica Acosta Peña,particular,CC 1725182869,Calle 45 # 48-58,3110039944,monica.pena12@correo.test,Inactivo
+C0158,Carlos Duarte Torres,particular,CC 1142237367,Calle 12 # 29-51,3279846601,carlos.torres85@correo.test,Activo
+C0159,Juliana Pérez Reyes,particular,CC 111396831,,3175477969,juliana.reyes10@correo.test,Activo
+C0160,Pedro Moreno Pérez,particular,CC 1091327273,Calle 67 # 21-98,,pedro.perez2@correo.test,Inactivo
+C0161,Sofía Vargas Vargas,particular,CC 1532521715,Calle 25 # 42-78,3019585437,sofia.vargas33@correo.test,Activo
+C0162,Alejandro Campos Jiménez,particular,CC 422481012,,3173700421,alejandro.jimenez76@correo.test,Activo
+C0163,Juan Rojas Silva,particular,CC 992405158,Calle 115 # 82-13,3059765693,,Inactivo
+C0164,Carlos García Gómez,particular,CC 909380786,Calle 12 # 27-35,3276677602,carlos.gomez52@correo.test,Activo
+C0165,Sara Gómez Ospina,particular,CC 726277129,Calle 45 # 7-90,3288402503,sara.ospina43@correo.test,Activo
+C0166,Lucía Campos Moreno,particular,CC 521652122,,3289045468,lucia.moreno46@correo.test,Activo
+C0167,Lina Cabrera Gutiérrez,particular,1478496323,Calle 104 # 42-7,3252548078,lina.gutierrez90@correo.test,Activo
+C0168,Natalia Vargas Cortés,particular,CC 17252799,,3054640110,natalia.cortes48@correo.test,Activo
+C0169,Alejandro Mendoza Jiménez,particular,CC 242620982,Calle 5 # 57-5,3284973451,alejandro.jimenez52@correo.test,Activo
+C0170,Verónica Montoya Herrera,particular,CC 1805243802,Calle 83 # 26-96,3049417946,,Activo
+C0171,Camilo Cortés Parra,particular,CC 442932793,Calle 105 # 92-77,3243898605,camilo.parra65@correo.test,Activo
+C0172,Felipe Montoya Cortés,particular,CC 504358739,,3174028616,felipe.cortes89correo.test,Activo
+C0173,Valentina Gutiérrez Mejía,particular,986776118,Calle 77 # 44-21,3052358010,valentina.mejia57@correo.test,Activo
+C0174,Juliana Cano Barrios,particular,CC 1861462969,Calle 24 # 6-62,3129811211,juliana.barrios95@correo.test,Activo
+C0175,Nicolás Restrepo Navarro,particular,CC 365131907,Calle 60 # 5-96,3064305947,nicolas.navarro21@correo.test,Activo
+C0176,Valentina Ramírez Salazar,particular,CC 84213958,Calle 64 # 5-93,3256137249,,Activo
+C0177,Nicolás Sánchez Ospina,particular,CC 1765297821,Calle 104 # 42-78,3029708080,nicolas.ospina14@correo.test,Activo
+C0178,Juliana Acosta Reyes,particular,CC 277130802,,327234055,juliana.reyes12@correo.test,Inactivo
+C0179,David Cortés Vargas,particular,CC 349347646,Calle 20 # 45-16,3219599787,david.vargas66@correo.test,Activo
+C0180,Lucía Reyes Rojas,particular,CC 1257213891,,3212357122,lucia.rojas37@correo.test,Activo
+C0181,Natalia Sánchez Restrepo,particular,615926363,,3012378255,,Activo
+C0182,Santiago Duarte Silva,particular,CC 743125358,,3129898826,santiago.silva7@correo.test,Activo
+C0183,Gabriela Sánchez Cano,particular,CC 336629169,Calle 32 # 58-13,3111181299,,Activo
+C0184,Camila Cabrera Londoño,particular,CC 1499135659,Calle 46 # 8-65,3254703533,camila.londono94@correo.test,Activo
+C0185,Isabela Ospina Martínez,particular,CC 284934326,Calle 20 # 73-53,3033736500,,Activo
+C0186,Miguel Mejía Castro,particular,CC 1542948669,,3036928605,,Activo
+C0187,Diana Sánchez Peña,particular,CC 538869531,Calle 34 # 75-49,3238476241,,Activo
+C0188,Juan Herrera Gutiérrez,particular,CC 293244263,,3254773090,juan.gutierrez5@correo.test,Inactivo
+C0189,Mónica Rodríguez Reyes,particular,CC 415428846,Calle 5 # 13-55,3137033523,monica.reyes96@correo.test,Activo
+C0190,Pedro Torres Londoño,particular,CC 1700444123,Calle 56 # 72-77,3079110723,pedro.londono8@correo.test,Activo
+C0191,Gabriela Mendoza Ramírez,particular,CC 1525746753,,3254840429,,Activo
+C0192,Valentina Ramírez Rojas,particular,CC 793788268,,3039248132,valentina.rojas58@correo.test,Activo
+C0193,Santiago Jiménez Torres,particular,CC 1912796609,Calle 88 # 52-91,3266594889,santiago.torres12@correo.test,Activo
+C0194,Laura Londoño Navarro,particular,CC 855935301,Calle 75 # 66-13,3258554149,laura.navarro41@correo.test,Inactivo
+C0195,Diana Martínez Barrios,particular,CC 1766582413,Calle 59 # 78-44,3242043961,,Activo
+C0196,Andrés Jiménez Torres,particular,1180045213,Calle 57 # 78-89,,,Activo
+C0197,Lina Gutiérrez Sánchez,particular,CC 248033145,Calle 18 # 13-18,3263897390,lina.sanchez40@correo.test,Activo
+C0198,Camila Peña Rodríguez,particular,CC 419084551,,3132037795,camila.rodriguez4@correo.test,Activo
+C0199,Mónica Pérez Torres,particular,CC 962614963,,3143635291,monica.torres74@correo.test,Activo
+C0200,David Londoño García,particular,CC 1589646041,Calle 100 # 79-58,3060342304,david.garcia71@correo.test,Activo
+C0201,Pedro Ramírez Pérez,particular,CC 1725381803,Calle 34 # 7-74,,pedro.perez80@correo.test,Activo
+C0202,Carolina Sánchez Navarro,particular,1443571106,Calle 114 # 67-97,317580377,,Activo
+C0203,Camilo Acosta Barrios,particular,CC 1277003446,,3068649118,,Activo
+C0204,Carlos Barrios Reyes,particular,CC 1611604354,Calle 77 # 98-95,3126710961,,Activo
+C0205,Mateo Restrepo Duarte,particular,CC 795144186,Calle 107 # 64-2,3125593340,mateo.duarte75@correo.test,Activo
+C0206,Daniel Ramírez Rojas,particular,641354133,Calle 5 # 13-62,3160904615,daniel.rojas81@correo.test,Activo
+C0207,Alejandro Navarro Vargas,particular,CC 1586068691,,3124934684,,Activo
+C0208,Paula Reyes Navarro,particular,CC 1395477532,,3273013161,paula.navarro45@correo.test,Inactivo
+C0209,Santiago Gómez Moreno,particular,CC 1722453269,,3182424842,santiago.moreno49@correo.test,Activo
+C0210,Lina Ospina Montoya,particular,CC 1949684588,,3072664738,lina.montoya92@correo.test,Activo
+C0211,Héctor Torres Montoya,particular,1838696734,Calle 23 # 8-40,3240990745,,Activo
+C0212,David Mendoza Cabrera,particular,CC 1838555999,Calle 71 # 96-7,3042090151,david.cabrera29@correo.test,Inactivo
+C0213,Alejandro Navarro Barrios,particular,CC 1089964975,,3130874068,,Activo
+C0214,Camila Martínez Cortés,particular,CC 1891102269,,3193898846,camila.cortes39@correo.test,Activo
+C0215,Carolina Campos Vargas,particular,CC 1442304197,Calle 101 # 53-56,3267400254,carolina.vargas18@correo.test,Activo
+C0216,Ana Cano Moreno,particular,733872124,Calle 103 # 84-68,3218051287,,Activo
+C0217,Camilo Herrera Campos,particular,CC 919538421,Calle 68 # 25-71,3142973148,camilo.campos15@correo.test,Activo
+C0218,Andrea Moreno Fuentes,particular,CC 1402125230,Calle 118 # 14-95,3161738046,andrea.fuentes50@correo.test,Activo
+C0219,Mateo Jiménez García,particular,CC 583036289,,3253631866,mateo.garcia67@correo.test,Activo
+C0220,Daniel Cortés Acosta,particular,CC 118762729,Calle 94 # 7-14,,daniel.acosta63@correo.test,Activo
+C0221,Alejandro Rodríguez López,particular,CC 1061808597,,3027670313,alejandro.lopez45@correo.test,Activo
+C0222,Luis Duarte Cano,particular,CC 1615980752,Calle 61 # 5-11,3126669026,luis.cano87@correo.test,Inactivo
+C0223,Carlos Cortés Cárdenas,particular,CC 1050832942,,3229669170,,Activo
+C0224,Héctor Cárdenas Rojas,particular,CC 26550799,Calle 16 # 91-35,3161861261,hector.rojas41@correo.test,Activo
+C0225,Verónica Mendoza Jiménez,particular,CC 716390203,Calle 81 # 83-3,3266158961,veronica.jimenez6@correo.test,Activo
+C0226,Sebastián Cabrera Martínez,particular,CC 1141539106,,3012180123,sebastian.martinez17@correo.test,Activo
+C0227,Laura Herrera Ospina,particular,CC 546769687,,3230773807,,Activo
+C0228,Daniela Rodríguez Montoya,particular,CC 1821792317,,3113871341,daniela.montoya93@correo.test,Activo
+C0229,Mateo Reyes Parra,particular,CC 1902585492,Calle 24 # 92-30,3132004282,mateo.parra92@correo.test,Activo
+C0230,Ricardo Reyes Parra,particular,CC 329982416,Calle 47 # 5-51,3199584709,ricardo.parra30@correo.test,Activo
+C0231,Diana Moreno Cabrera,particular,CC 1142878708,,3124036363,diana.cabrera13@correo.test,Activo
+C0232,Andrés Silva Parra,particular,CC 837466364,Calle 110 # 92-25,329204278,andres.parra7@correo.test,Activo
+C0233,Isabela Londoño Castro,particular,CC 1629887618,Calle 38 # 54-27,3219841639,isabela.castro97correo.test,Activo
+C0234,Miguel Silva Navarro,particular,CC 788120504,Calle 74 # 90-32,3293203607,miguel.navarro33@correo.test,Activo
+C0235,Sofía Herrera Ortiz,particular,CC 1499594440,Calle 17 # 14-29,3235821245,sofia.ortiz13@correo.test,Activo
+C0236,Ana Díaz Salazar,particular,CC 562111870,Calle 93 # 56-38,3167667568,,Activo
+C0237,Miguel Sánchez Gómez,particular,CC 688748807,,3049232387,miguel.gomez23@correo.test,Activo
+C0238,Luis Campos Díaz,particular,CC 1660778492,Calle 57 # 39-42,3273069089,luis.diaz92@correo.test,Activo
+C0239,Camila Torres Rodríguez,particular,CC 494301718,Calle 8 # 75-76,3274000837,camila.rodriguez62@correo.test,Activo
+C0240,Manuela Duarte Fuentes,particular,CC 1649290174,Calle 19 # 94-96,3060820350,manuela.fuentes12@correo.test,Activo
+C0241,Lucía Mejía Cabrera,particular,CC 339004746,Calle 108 # 7-12,3255041842,lucia.cabrera92@correo.test,Inactivo
+C0242,Paula Torres Hernández,particular,CC 424095729,Calle 27 # 89-86,3133094572,paula.hernandez14@correo.test,Activo
+C0243,Carlos Cabrera Acosta,particular,CC 1380727772,Calle 60 # 26-52,,,Activo
+C0244,Valentina Barrios Jiménez,particular,CC 718309187,Calle 85 # 42-20,3063147590,valentina.jimenez72@correo.test,Activo
+C0245,Héctor Rodríguez Duarte,particular,CC 282847169,Calle 28 # 16-9,3139859187,,Activo
+C0246,Nicolás Parra Londoño,particular,CC 941754298,,3232582759,nicolas.londono36@correo.test,Activo
+C0247,Paula Moreno Mendoza,particular,CC 205520822,Calle 60 # 42-77,3060085317,,Activo
+C0248,Ricardo Ospina López,particular,CC 1171105641,,3253141517,ricardo.lopez47@correo.test,Activo
+C0249,Daniela Díaz Martínez,particular,CC 660209599,Calle 17 # 50-50,3017718620,daniela.martinez10@correo.test,Activo
+C0250,Carlos Rojas Navarro,particular,CC 41937057,Calle 48 # 40-29,3145197728,carlos.navarro29@correo.test,Activo
+C0251,Lucía Cortés Jiménez,particular,CC 164353704,Calle 29 # 90-90,3287747794,lucia.jimenez67@correo.test,Activo
+C0252,Héctor Castro Navarro,particular,CC 1905283171,Calle 94 # 31-9,3068897159,hector.navarro51@correo.test,Activo
+C0253,Daniela Jiménez Martínez,particular,CC 1907881213,Calle 14 # 81-10,3117749224,,Activo
+C0254,Mateo Cortés Díaz,particular,CC 37771994,Calle 30 # 80-66,3023169424,mateo.diaz86@correo.test,Activo
+C0255,María Ramírez Pérez,particular,CC 1731291647,Calle 47 # 23-16,3111152490,,Inactivo
+C0256,Alejandro Montoya Ramírez,particular,CC 1303121568,Calle 86 # 44-25,3232688743,alejandro.ramirez34@correo.test,Activo
+C0257,Santiago Sánchez Duarte,particular,CC 1008294504,,3264863157,santiago.duarte37@correo.test,Activo
+C0258,Ricardo Hernández Cano,particular,1642563327,,3027201946,ricardo.cano92@correo.test,Activo
+C0259,Lucía Sánchez Fuentes,particular,CC 1194778672,,3139488136,lucia.fuentes12@correo.test,Activo
+C0260,Felipe Sánchez Montoya,particular,CC 160669708,Calle 45 # 87-73,3196134786,felipe.montoya48@correo.test,Inactivo
+C0261,Jorge Reyes Duarte,particular,CC 1539287704,,3014656917,jorge.duarte75@correo.test,Activo
+C0262,Sebastián Rodríguez Vargas,particular,CC 77250921,Calle 85 # 75-88,3153701415,,Activo
+C0263,Mónica Reyes Navarro,particular,CC 1929439970,Calle 29 # 45-55,,monica.navarro48@correo.test,Activo
+C0264,Camilo Vargas Gutiérrez,particular,CC 1983325696,Calle 17 # 25-74,,,Activo
+C0265,Lina Gómez Salazar,particular,CC 1680071813,Calle 29 # 50-46,3189751344,lina.salazar39@correo.test,Activo
+C0266,Diana Ortiz Mejía,particular,CC 1761465795,Calle 46 # 32-91,3095329334,diana.mejia9@correo.test,Activo
+C0267,Sofía Montoya Cortés,particular,CC 1339636236,Calle 71 # 91-41,3259030051,sofia.cortes28@correo.test,Inactivo
+C0268,María Mendoza Cárdenas,particular,CC 1697167186,Calle 29 # 35-69,3039543469,maria.cardenas87@correo.test,Activo
+C0269,Sofía Montoya Díaz,particular,CC 1227413946,Calle 87 # 98-94,3122458995,sofia.diaz92@correo.test,Inactivo
+C0270,Luis Rojas Parra,particular,CC 1083339583,,3216626725,luis.parra85@correo.test,Activo
+C0271,Manuela Cabrera Londoño,particular,CC 1256842543,,3132524118,manuela.londono40@correo.test,Activo
+C0272,Laura Parra Jiménez,particular,CC 1799908042,Calle 28 # 78-77,3187578302,laura.jimenez36@correo.test,Activo
+C0273,Natalia Acosta Montoya,particular,CC 1215078356,Calle 13 # 35-13,3282005863,,Activo
+C0274,Óscar Ramírez Cabrera,particular,CC 634541994,Calle 24 # 3-89,3227273913,oscar.cabrera70@correo.test,Activo
+C0275,Ana Castro Díaz,particular,CC 979545647,,3028709136,ana.diaz24@correo.test,Inactivo
+C0276,Nicolás Gutiérrez Montoya,particular,CC 879093276,,3061573266,nicolas.montoya61@correo.test,Activo
+C0277,Camilo Castro Ospina,particular,CC 1442952784,Calle 67 # 21-42,3246342938,camilo.ospina90@correo.test,Inactivo
+C0278,Juliana Ramírez Sánchez,particular,CC 671002783,Calle 2 # 13-2,3122930530,,Activo
+C0279,Camilo Gutiérrez Peña,particular,CC 1374009669,,3276590576,camilo.pena75@correo.test,Activo
+C0280,Paula Reyes Gómez,particular,CC 1552952119,Calle 116 # 57-60,3171930170,paula.gomez79@correo.test,Activo
+C0281,Luis Mendoza Sánchez,particular,CC 1851668954,,3142715642,luis.sanchez85@correo.test,Activo
+C0282,Camila Montoya Rojas,particular,CC 1123105642,,3230580999,camila.rojas85@correo.test,Activo
+C0283,Lucía Fuentes Rodríguez,particular,CC 828062005,Calle 11 # 5-83,3174527267,lucia.rodriguez41@correo.test,Activo
+C0284,Laura Navarro Campos,particular,CC 37348079,Calle 110 # 94-49,3259393570,laura.campos87@correo.test,Activo
+C0285,María López Barrios,particular,CC 394033466,Calle 23 # 35-83,3262424896,maria.barrios23@correo.test,Activo
+C0286,Miguel Barrios Ramírez,particular,CC 1646876482,Calle 53 # 96-95,3025164746,miguel.ramirez36@correo.test,Activo
+C0287,David López Rodríguez,particular,CC 503531573,Calle 63 # 43-64,3053030022,,Activo
+C0288,Juliana Herrera Moreno,particular,CC 891359967,Calle 64 # 47-63,3026296065,juliana.moreno45@correo.test,Activo
+C0289,Daniel García Jiménez,particular,CC 440845315,,,daniel.jimenez5@correo.test,Activo
+C0290,Óscar Mejía Parra,particular,CC 201411107,,313639093,oscar.parra94@correo.test,Inactivo
+C0291,Verónica Vargas Mendoza,particular,CC 30460269,Calle 16 # 57-15,3124712959,veronica.mendoza28@correo.test,Activo
+C0292,Juliana Díaz Castro,particular,CC 396200453,Calle 34 # 80-11,3272277260,juliana.castro16@correo.test,Activo
+C0293,Luis Cárdenas Peña,particular,CC 1718258828,,3235779840,luis.pena60@correo.test,Activo
+C0294,Sebastián Gómez Castro,particular,CC 379022360,,3153979546,,Activo
+C0295,Verónica Cano Mejía,particular,CC 201351922,Calle 46 # 18-52,3196394594,veronica.mejia5@correo.test,Activo
+C0296,Daniel Restrepo Silva,particular,CC 444919270,Calle 113 # 81-37,3122686490,,Activo
+C0297,Nicolás Jiménez Herrera,particular,CC 1958036851,Calle 42 # 96-60,3077644130,nicolas.herrera70@correo.test,Activo
+C0298,Jorge Montoya Londoño,particular,CC 1708122542,Calle 42 # 49-65,3094251302,,Activo
+C0299,Óscar Reyes Ortiz,particular,CC 338771745,Calle 63 # 74-39,3292215835,,Activo
+C0300,Miguel Restrepo Castro,particular,CC 1106445379,,3020745523,miguel.castro91@correo.test,Inactivo
+C0301,Lina Pérez Rojas,particular,CC 1664978566,Calle 27 # 41-59,3175558480,lina.rojas60@correo.test,Activo
+C0302,Nicolás Peña Cano,particular,CC 1368096874,Calle 16 # 85-7,3295991686,,Activo
+C0303,Pedro Rojas Parra,particular,1700213612,,3133257156,pedro.parra9@correo.test,Activo
+C0304,Laura Vargas Ortiz,particular,CC 151879858,Calle 72 # 51-50,3068419822,laura.ortiz63@correo.test,Activo
+C0305,Diana Jiménez Cabrera,particular,CC 861853722,,3181525879,diana.cabrera13@correo.test,Activo
+C0306,Sara Cabrera Rojas,particular,54714297,Calle 7 # 34-37,3143342360,,Activo
+C0307,Mónica Cortés García,particular,1540750054,Calle 55 # 48-44,3227911203,monica.garcia34@correo.test,Activo
+C0308,Sebastián García Rojas,particular,CC 211070949,Calle 85 # 92-62,,,Activo
+C0309,Manuela Duarte Díaz,particular,CC 811216543,Calle 97 # 50-95,3115059887,manuela.diaz33@correo.test,Activo
+C0310,Héctor Moreno Rodríguez,particular,CC 183007328,,3123733411,hector.rodriguez19@correo.test,Activo
+C0311,Laura Gómez Reyes,particular,CC 1371261676,Calle 38 # 29-72,3168660526,,Activo
+C0312,Pedro Gómez Navarro,particular,CC 332325712,Calle 19 # 14-25,3245215336,,Activo
+C0313,Miguel Rojas Cano,particular,CC 219343097,Calle 18 # 75-11,3226747433,miguel.cano45@correo.test,Activo
+C0314,Lucía Hernández Duarte,particular,CC 394960652,Calle 16 # 60-81,3137099488,lucia.duarte14@correo.test,Activo
+C0315,Ana Campos Reyes,particular,CC 41776700,Calle 91 # 4-52,,ana.reyes55@correo.test,Activo
+C0316,Pedro Duarte Peña,particular,CC 464155050,Calle 3 # 37-74,3167768262,pedro.pena53@correo.test,Inactivo
+C0317,Mónica Cano Mejía,particular,CC 1460517676,Calle 104 # 34-27,3048469393,,Activo
+C0318,Valentina Díaz Ospina,particular,CC 1887813837,Calle 78 # 81-31,3132246451,valentina.ospina9@correo.test,Inactivo
+C0319,Sofía Duarte Martínez,particular,CC 1103526518,Calle 108 # 48-70,3111286127,sofia.martinez87@correo.test,Activo
+C0320,Sara Fuentes Ramírez,particular,CC 1268216612,,3143705115,,Activo
+C0321,Fundación Musical Maestro,escuela,NIT 837862006-3,,3255571874,fundacion.maestro38@correo.test,Inactivo
+C0322,Conservatorio Santa Cecilia,escuela,NIT 842057573-6,Calle 72 # 86-9,3024131098,conservatorio.cecilia44@correo.test,Activo
+C0323,Fundación Musical Octava,escuela,NIT 810768947-1,Calle 104 # 14-25,3135367551,fundacion.octava40@correo.test,Activo
+C0324,Academia Staccato,escuela,NIT 854988822-8,,,,Activo
+C0325,Conservatorio Andante,escuela,NIT 803137769-4,Calle 39 # 4-82,3155117025,,Activo
+C0326,Fundación Musical Tempo,escuela,NIT 876747248-5,Calle 20 # 94-26,3079385294,fundacion.tempo52@correo.test,Activo
+C0327,Conservatorio Lírica,escuela,NIT 900342198-5,Calle 118 # 73-49,3243025673,conservatorio.lirica42@correo.test,Activo
+C0328,Escuela de Música Sol Mayor,escuela,NIT 829271607-1,Calle 19 # 34-16,3236109796,escuela.mayor97@correo.test,Activo
+C0329,Conservatorio Barroco,escuela,NIT 901961401-1,,3187189333,conservatorio.barroco18@correo.test,Activo
+C0330,Fundación Musical Diapasón,escuela,NIT 872803597-1,Calle 115 # 60-26,3267808971,fundacion.diapason93@correo.test,Activo
+C0331,Conservatorio Aurora,escuela,NIT 823078270-8,Calle 74 # 93-34,3039734557,,Activo
+C0332,Conservatorio Los Andes,escuela,NIT 844887730-7,Calle 56 # 47-32,3173808565,,Activo
+C0333,Academia Andante,escuela,NIT 822041768-7,Calle 106 # 31-92,3127448109,academia.andante7@correo.test,Activo
+C0334,Academia Fuga,escuela,NIT 864243495-4,,,academia.fuga6@correo.test,Activo
+C0335,Fundación Musical Vivace,escuela,NIT 859318430-8,,3257658956,fundacion.vivace59@correo.test,Activo
+C0336,Escuela de Música Obertura,escuela,NIT 821723565-8,,3283939974,escuela.obertura41@correo.test,Inactivo
+C0337,Conservatorio Sinfonía,escuela,NIT 867286683-5,Calle 45 # 81-69,3115462082,conservatorio.sinfonia65@correo.test,Activo
+C0338,Escuela de Música Sostenido,escuela,NIT 800111981-4,Calle 62 # 80-60,3118100474,,Inactivo
+C0339,Conservatorio Nuevo Siglo,escuela,NIT 875482456-0,,3121306721,conservatorio.siglo64@correo.test,Activo
+C0340,Conservatorio Maestro,escuela,NIT 846219793-8,Calle 15 # 38-21,3060944377,conservatorio.maestro34@correo.test,Activo
+C0341,Conservatorio Armónica,escuela,NIT 833521597-7,,3123810990,conservatorio.armonica90@correo.test,Inactivo
+C0342,Academia Bemol,escuela,NIT 850311156-8,Calle 40 # 28-94,3079986067,,Activo
+C0343,Fundación Musical Sonata,escuela,NIT 824809294-8,Calle 4 # 12-21,3272332148,fundacion.sonata60@correo.test,Activo
+C0344,Conservatorio Euterpe,escuela,NIT 869346204-7,Calle 89 # 14-82,3174515131,conservatorio.euterpe24@correo.test,Activo
+C0345,Fundación Musical Barroco,escuela,NIT 835215654-1,Calle 77 # 40-16,3017408138,,Activo
+C0346,Escuela de Música Andante,escuela,NIT 814351093-4,Calle 66 # 12-44,3016097779,escuela.andante85@correo.test,Activo
+C0347,Fundación Musical Crescendo,escuela,NIT 861740395-8,Calle 4 # 20-39,3052581359,,Activo
+C0348,Escuela de Música Del Caribe,escuela,NIT 805174272-9,Calle 17 # 45-51,3161912832,,Activo
+C0349,Escuela de Música Tempo,escuela,NIT 834953793-3,Calle 65 # 17-1,3175104247,escuela.tempo78@correo.test,Activo
+C0350,Fundación Musical Cantabile,escuela,NIT 824995654-0,,3161254425,,Activo
+C0351,Fundación Musical Légato,escuela,NIT 881799678-0,,3033378456,fundacion.legato42@correo.test,Activo
+C0352,Academia Barroco,escuela,NIT 819967064-8,Calle 44 # 91-49,3021388030,,Activo
+C0353,Academia Euterpe,escuela,NIT 884096944-9,Calle 41 # 46-14,3165251187,academia.euterpe88@correo.test,Activo
+C0354,Academia Armonía,escuela,NIT 843081670-2,,3078393158,,Activo
+C0355,Conservatorio Obertura,escuela,NIT 867083409-0,Calle 14 # 24-48,3092020358,conservatorio.obertura84@correo.test,Activo
+C0356,Conservatorio Fermata,escuela,NIT 825513102-2,,3012033351,conservatorio.fermata17@correo.test,Activo
+C0357,Fundación Musical Cadencia,escuela,NIT 901260745-6,Calle 9 # 76-28,3254183558,,Activo
+C0358,Fundación Musical Santa Cecilia,escuela,NIT 800966470-1,Calle 102 # 70-46,3113484896,fundacion.cecilia83@correo.test,Activo
+C0359,Escuela de Música Contrapunto,escuela,NIT 818097589-8,Calle 63 # 92-77,3211949963,escuela.contrapunto17@correo.test,Activo
+C0360,Conservatorio Cadencia,escuela,NIT 846607798-4,Calle 90 # 51-9,3236742381,conservatorio.cadencia53@correo.test,Activo
+C0361,Escuela de Música Partitura,escuela,NIT 819281944-9,Calle 109 # 78-93,3243046277,,Inactivo
+C0362,Conservatorio Del Caribe,escuela,NIT 820517218-2,Calle 108 # 7-78,3245967502,conservatorio.caribe75@correo.test,Activo
+C0363,Escuela de Música Melodía,escuela,NIT 842321072-9,Calle 106 # 88-31,3045537510,escuela.melodia36@correo.test,Activo
+C0364,Academia Compás,escuela,NIT 814639608-6,,3227758815,academia.compas53@correo.test,Activo
+C0365,Conservatorio Vivace,escuela,NIT 827944527-2,Calle 26 # 94-67,3278268604,conservatorio.vivace33@correo.test,Activo
+C0366,Escuela de Música Armonía,escuela,NIT 892440880-9,Calle 87 # 5-85,3245690796,escuela.armonia87@correo.test,Activo
+C0367,Conservatorio Sol Mayor,escuela,NIT 831231262-2,,3210620292,conservatorio.mayor33@correo.test,Activo
+C0368,Escuela de Música Compás,escuela,NIT 864758148-3,Calle 49 # 9-18,3052767222,escuela.compas41@correo.test,Activo
+C0369,Fundación Musical Sol Mayor,escuela,NIT 897209611-8,,3149923294,,Activo
+C0370,Fundación Musical Fuga,escuela,NIT 819526730-8,Calle 112 # 19-37,3220207767,fundacion.fuga55@correo.test,Activo
+C0371,Conservatorio Sonata,escuela,NIT 887315340-9,Calle 105 # 54-21,3016945552,,Activo
+C0372,Conservatorio Armonía,escuela,NIT 869407477-2,Calle 3 # 7-58,3018028532,conservatorio.armonia41@correo.test,Activo
+C0373,Fundación Musical Fermata,escuela,NIT 809310339-9,,3178000285,,Activo
+C0374,Academia Crescendo,escuela,NIT 883366172-6,Calle 27 # 37-56,3023632493,academia.crescendo58@correo.test,Activo
+C0375,Fundación Musical Contrapunto,escuela,NIT 821355205-8,Calle 16 # 92-8,3143075570,fundacion.contrapunto66@correo.test,Inactivo
+C0376,Fundación Musical Aurora,escuela,NIT 823681629-1,,3189997278,fundacion.aurora84@correo.test,Activo
+C0377,Fundación Musical Armonía,escuela,NIT 831823106-9,,3060138703,fundacion.armonia94@correo.test,Activo
+C0378,Escuela de Música Sinfonía,escuela,NIT 893463208-4,Calle 45 # 30-67,3262768081,,Inactivo
+C0379,Conservatorio Crescendo,escuela,NIT 845892691-1,Calle 16 # 69-62,3013330356,conservatorio.crescendo57@correo.test,Activo
+C0380,Conservatorio Contrapunto,escuela,NIT 836836178-0,Calle 66 # 66-93,3151450154,conservatorio.contrapunto55@correo.test,Activo
+C0381,Orquesta Filarmónica Escala,orquesta,NIT 893425083-9,Calle 81 # 90-62,3191014920,orquesta.escala86@correo.test,Inactivo
+C0382,Orquesta Sinfónica Obertura,orquesta,NIT 857361489-4,,3178787359,orquesta.obertura32@correo.test,Activo
+C0383,Orquesta de Cámara Cadencia,orquesta,NIT 875232233-4,Calle 7 # 61-1,3245340154,orquesta.cadencia87@correo.test,Activo
+C0384,Orquesta Municipal Tempo,orquesta,NIT 877505494-8,,3243943940,orquesta.tempo60@correo.test,Activo
+C0385,Orquesta Filarmónica Allegro,orquesta,NIT 886092905-4,Calle 16 # 15-3,3195508875,orquesta.allegro86@correo.test,Activo
+C0386,Orquesta Municipal Melodía,orquesta,NIT 802266967-5,Calle 32 # 30-60,3084601311,orquesta.melodia1@correo.test,Activo
+C0387,Orquesta Municipal Barroco,orquesta,NIT 858294657-9,Calle 119 # 74-17,3053067434,orquesta.barroco67@correo.test,Activo
+C0388,Orquesta de Cámara Armónica,orquesta,NIT 865297112-8,Calle 93 # 22-26,,orquesta.armonica36@correo.test,Activo
+C0389,Orquesta Sinfónica Los Andes,orquesta,NIT 854090272-0,Calle 99 # 94-20,3247351961,orquesta.andes54@correo.test,Activo
+C0390,Orquesta Sinfónica Juvenil Cadencia,orquesta,NIT 819169668-6,,3222093057,orquesta.cadencia74@correo.test,Activo
+C0391,Orquesta Filarmónica Del Caribe,orquesta,NIT 837709523-6,,,orquesta.caribe82@correo.test,Activo
+C0392,Orquesta Municipal Euterpe,orquesta,NIT 808616954-1,Calle 24 # 75-23,3233496960,orquesta.euterpe69@correo.test,Activo
+C0393,Orquesta Sinfónica Fuga,orquesta,NIT 857918039-6,,3260440267,orquesta.fuga17@correo.test,Inactivo
+C0394,Orquesta Sinfónica Aire y Madera,orquesta,NIT 879559516-2,Calle 93 # 74-31,3144595224,,Activo
+C0395,Orquesta Municipal Staccato,orquesta,NIT 815079973-9,,3234299086,orquesta.staccato32@correo.test,Activo
+C0396,Orquesta Sinfónica Juvenil Fuga,orquesta,NIT 823653440-3,Calle 48 # 14-37,,,Activo
+C0397,Orquesta Sinfónica Solfeo,orquesta,NIT 895882394-3,Calle 30 # 17-16,,,Activo
+C0398,Orquesta Sinfónica Aurora,orquesta,NIT 869335888-1,Calle 55 # 16-72,3136922242,orquesta.aurora14@correo.test,Activo
+C0399,Orquesta de Cámara Andante,orquesta,NIT 808890015-1,Calle 112 # 32-6,3159044308,orquesta.andante63@correo.test,Activo
+C0400,Orquesta Sinfónica Concertino,orquesta,NIT 878198238-9,,3178456519,orquesta.concertino95@correo.test,Inactivo
+C0401,Orquesta Sinfónica Juvenil Légato,orquesta,NIT 872493886-8,Calle 43 # 31-89,3152932383,orquesta.legato11@correo.test,Activo
+C0402,Orquesta de Cámara Tempo,orquesta,NIT 867554963-6,Calle 26 # 60-34,3079449468,orquesta.tempo18@correo.test,Activo
+C0403,Orquesta Municipal Sol Mayor,orquesta,NIT 817504581-3,,3039058978,,Inactivo
+C0404,Orquesta Filarmónica Euterpe,orquesta,NIT 835009719-3,Calle 87 # 12-79,3177845338,orquesta.euterpe29@correo.test,Activo
+C0405,Orquesta Sinfónica Juvenil Vivace,orquesta,NIT 801637362-5,,3243296083,orquesta.vivace10@correo.test,Activo
+C0406,Felipe García,particular,CC 1827492388,Calle 114 # 69-56,3223645343,felipe.garcia22@correo.test,Activo
+C0407,C. Rojas Pérez,particular,411602206,Calle 63 # 38-95,3080064510,,Activo
+C0408,Sebastian Garcia Rojas,particular,211070949,Calle 116 # 57-56,3271191899,sebastian.rojas15@correo.test,Activo
+C0409,David Cortés,particular,CC 349347646,Calle 113 # 41-69,3168991629,david.cortes67@correo.test,Activo
+C0410,Juan Ospina,particular,CC 124667965,Calle 11 # 36-67,3298451494,juan.ospina38@correo.test,Activo
+C0411,C. Peña Rodríguez,particular,419084551,,3054323787,c.rodriguez13@correo.test,Activo
+C0412,Lina aRmírez Cárdenas,particular,,Calle 83 # 67-81,3256960073,lina.cardenas52@correo.test,Activo
+C0413,PaulaO spina Restrepo,particular,,,3139000026,paulao.restrepo88@correo.test,Activo
+C0414,Daniel Rmaírez Rojas,particular,,,3193908937,daniel.rojas54@correo.test,Activo
+C0415,Jorge Gutiérrez Cano,particular,,Calle 44 # 26-97,315957789,jorge.cano79@correo.test,Activo

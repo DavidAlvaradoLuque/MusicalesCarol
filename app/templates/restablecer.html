@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block t %}Nueva contraseña{% endblock %}{% block c %}<div class="login card"><h2>Nueva contraseña</h2><form method="post"><input type="hidden" name="_csrf" value="{{ csrf_token() }}">
+<label for="a">Nueva contraseña (mín. 8, letras y números)</label><input id="a" name="clave" type="password" required autofocus><label for="b">Repítala</label><input id="b" name="clave2" type="password" required><p><button class="btn" style="width:100%">Guardar</button></p></form></div>{% endblock %}

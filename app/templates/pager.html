@@ -1,0 +1,2 @@
+{% if paginas > 1 %}<div class="pager"><span class="small mut">Página {{ pag }} de {{ paginas }}</span>
+{% if pag > 1 %}<a class="btn sec sm" href="{{ pagurl(pag-1) }}">‹ Anterior</a>{% endif %}{% if pag < paginas %}<a class="btn sec sm" href="{{ pagurl(pag+1) }}">Siguiente ›</a>{% endif %}</div>{% endif %}

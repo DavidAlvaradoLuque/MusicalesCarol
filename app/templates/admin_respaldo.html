@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block t %}Respaldo{% endblock %}{% block c %}<h2>Copia de seguridad</h2><p class="sub">Dónde está la base de datos: <b>{{ uri }}</b></p>
+<div class="card" style="max-width:640px"><p>La base de datos vive en un único archivo en el mismo equipo que ejecuta la aplicación. Descargue una copia con regularidad y guárdela en otro lugar.</p>
+{% if es_sqlite %}<form method="post"><input type="hidden" name="_csrf" value="{{ csrf_token() }}"><button class="btn">Descargar copia de seguridad (.db)</button></form>
+<p class="small mut">Para restaurar: cierre la app, reemplace <code>taller.db</code> por la copia y vuelva a abrirla.</p>{% else %}<p class="mut">Está usando otro motor de base de datos; haga el respaldo con sus herramientas.</p>{% endif %}</div>{% endblock %}
